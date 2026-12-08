@@ -2,76 +2,6 @@
   "itoutlet": [
     {
       "store": "IT Outlet",
-      "title": "Lenovo ThinkPad T480 i7/16GB/240GB SSD",
-      "brand": "Lenovo",
-      "series": "ThinkPad",
-      "model": "Lenovo ThinkPad T480 i7",
-      "cpu": "Core i7 (8th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 240,
-      "price_ils": 1200,
-      "deal_price_ils": 1100,
-      "deal_label": "1,100 ₪ (100 ₪ Coupon)",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Modular / Semi-Modular",
-      "upgradability_score": 7.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.itoutlet.co.il/items/7478945-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Lenovo-ThinkPad-T480-i7-16GB-240GB-SSD-",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/15606565/show/ef6a9086d4272719478885938cb902f9.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.5,
-      "battery_wh": 50,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "fallback_estimate",
-      "weight_source": "fallback_estimate",
-      "battery_source": "fallback_estimate",
-      "confidence_level": "estimated",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-07"
-    },
-    {
-      "store": "IT Outlet",
-      "title": "Lenovo Thinkpad X390 Yoga i5/16GB/256GB SSD",
-      "brand": "Lenovo",
-      "series": "ThinkPad",
-      "model": "Lenovo Thinkpad X390 Yoga i5",
-      "cpu": "Core i5",
-      "ram_gb": 16,
-      "storage_gb": 256,
-      "price_ils": 1300,
-      "deal_price_ils": 1200,
-      "deal_label": "1,200 ₪ (100 ₪ Coupon)",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Modular / Semi-Modular",
-      "upgradability_score": 7.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.itoutlet.co.il/items/9226549-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-Lenovo-Thinkpad-X390-Yoga-i5-16GB-256GB-SSD-",
-      "gpu": "Integrated",
-      "is_touch": true,
-      "is_2in1": true,
-      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/23583040/show/609a62ad37ae9609361e3dd2b9c3f04a.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.5,
-      "battery_wh": 50,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "fallback_estimate",
-      "weight_source": "fallback_estimate",
-      "battery_source": "fallback_estimate",
-      "confidence_level": "estimated",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-07"
-    },
-    {
-      "store": "IT Outlet",
       "title": "Dell Latitude 7400 i7/16GB/500GB SSD",
       "brand": "Dell",
       "series": "Latitude",
@@ -79,9 +9,9 @@
       "cpu": "Core i7 (8th Gen)",
       "ram_gb": 16,
       "storage_gb": 500,
-      "price_ils": 1700,
-      "deal_price_ils": 1600,
-      "deal_label": "1,600 ₪ (100 ₪ Coupon)",
+      "price_ils": 1500,
+      "deal_price_ils": 1400,
+      "deal_label": "1,400 ₪ (100 ₪ Coupon)",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "Modular / Semi-Modular",
       "upgradability_score": 7.5,
@@ -103,7 +33,42 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
+    },
+    {
+      "store": "IT Outlet",
+      "title": "Dell Latitude 7410 i7/16GB/500GB SSD",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "Dell Latitude 7410 i7",
+      "cpu": "Core i7 (10th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 500,
+      "price_ils": 1700,
+      "deal_price_ils": 1600,
+      "deal_label": "1,600 ₪ (100 ₪ Coupon)",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Soldered (Fixed)",
+      "upgradability_score": 5.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.itoutlet.co.il/items/6851586-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Dell-Latitude-7410-i7-16GB-500GB-SSD",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/14373246/show/ef135ed3f40513178ff0fac8f233e3b3.jpg",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.35,
+      "battery_wh": 50,
+      "ram_gen": "LPDDR4x",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -138,42 +103,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
-    },
-    {
-      "store": "IT Outlet",
-      "title": "Dell Latitude 7410 i7/16GB/500GB SSD",
-      "brand": "Dell",
-      "series": "Latitude",
-      "model": "Dell Latitude 7410 i7",
-      "cpu": "Core i7 (10th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 500,
-      "price_ils": 2000,
-      "deal_price_ils": 1900,
-      "deal_label": "1,900 ₪ (100 ₪ Coupon)",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Soldered (Fixed)",
-      "upgradability_score": 5.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.itoutlet.co.il/items/6851586-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Dell-Latitude-7410-i7-16GB-500GB-SSD",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/14373246/show/ef135ed3f40513178ff0fac8f233e3b3.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.35,
-      "battery_wh": 50,
-      "ram_gen": "LPDDR4x",
-      "ram_source": "chassis_decoder",
-      "screen_source": "chassis_decoder",
-      "weight_source": "chassis_decoder",
-      "battery_source": "fallback_estimate",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -208,7 +138,77 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
+    },
+    {
+      "store": "IT Outlet",
+      "title": "סדרה עסקית Lenovo ThinkPad E15 GEN2 i7/16GB/500GB SSD",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "סדרה עסקית Lenovo ThinkPad E15 GEN2 i7",
+      "cpu": "Core i7 (11th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 500,
+      "price_ils": 2200,
+      "deal_price_ils": 2100,
+      "deal_label": "2,100 ₪ (100 ₪ Coupon)",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.itoutlet.co.il/items/8252186-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-%D7%A1%D7%93%D7%A8%D7%94-%D7%A2%D7%A1%D7%A7%D7%99%D7%AA-Lenovo-ThinkPad-E15-GEN2-i7-16GB-500GB-SSD",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/17265876/show/357d7e80886a379c9fe08a2fc2eb8886.jpg",
+      "screen_size_in": 15.6,
+      "weight_kg": 1.75,
+      "battery_wh": 54,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-08"
+    },
+    {
+      "store": "IT Outlet",
+      "title": "Lenovo ThinkPad P15s Gen 2 i7/16GB/512GB SSD",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "Lenovo ThinkPad P15s Gen 2 i7",
+      "cpu": "Core i7 (11th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "price_ils": 2200,
+      "deal_price_ils": 2100,
+      "deal_label": "2,100 ₪ (100 ₪ Coupon)",
+      "storage_type": "⚡ Dual M.2 PCIe NVMe Slots",
+      "ram_type": "2x SODIMM Slots (up to 64GB)",
+      "upgradability_score": 9.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.itoutlet.co.il/items/8771783-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-%D7%9C%D7%A2%D7%A8%D7%99%D7%9B%D7%94-%D7%92%D7%A8%D7%A4%D7%99%D7%AA-Lenovo-ThinkPad-P15s-Gen-2-i7-16GB-512GB-SSD",
+      "gpu": "NVIDIA Quadro P520",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/19853056/show/26c718f1e9f793d876de01a829f7a722.jpg",
+      "screen_size_in": 15.6,
+      "weight_kg": 1.75,
+      "battery_wh": 51,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "chassis_decoder",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -243,7 +243,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -278,7 +278,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -313,7 +313,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -348,7 +348,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -383,7 +383,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -418,7 +418,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -453,7 +453,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -488,7 +488,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -523,7 +523,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -558,7 +558,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -593,7 +593,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -628,7 +628,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -663,7 +663,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -698,7 +698,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -733,7 +733,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -768,7 +768,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -803,7 +803,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -838,7 +838,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -873,7 +873,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -908,7 +908,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -943,7 +943,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -978,7 +978,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -1013,7 +1013,42 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
+    },
+    {
+      "store": "IT Outlet",
+      "title": "Lenovo ThinkPad P1 Gen 5 i7/32GB/1TB SSD",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "Lenovo ThinkPad P1 Gen 5 i7",
+      "cpu": "Core i7 (5th Gen)",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "price_ils": 4900,
+      "deal_price_ils": 4704,
+      "deal_label": "4,704 ₪ (4% Card Disc.)",
+      "storage_type": "⚡ Dual M.2 PCIe NVMe Slots",
+      "ram_type": "2x SODIMM Slots (up to 64GB)",
+      "upgradability_score": 9.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.itoutlet.co.il/items/8561572-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-%D7%9C%D7%A2%D7%A8%D7%99%D7%9B%D7%94-%D7%92%D7%A8%D7%A4%D7%99%D7%AA-Lenovo-ThinkPad-P1-Gen-5-i7-32GB-1TB-SSD",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/18775989/show/b0b64218d0c0b3639191d2f6c3f62328.jpg",
+      "screen_size_in": 14.0,
+      "weight_kg": 2.05,
+      "battery_wh": 54,
+      "ram_gen": "DDR3L",
+      "ram_source": "chassis_decoder",
+      "screen_source": "fallback_estimate",
+      "weight_source": "chassis_decoder",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -1048,7 +1083,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -1083,7 +1118,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -1118,7 +1153,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -1153,7 +1188,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -1188,7 +1223,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "IT Outlet",
@@ -1223,80 +1258,10 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
-    },
-    {
-      "store": "IT Outlet",
-      "title": "מחשב לעריכה גרפית מחודש Dell Precision 5570 i9/64GB/1TB SSD",
-      "brand": "Dell",
-      "series": "Precision",
-      "model": "מחשב לעריכה גרפית מחודש Dell Precision 5570 i9",
-      "cpu": "Core i9",
-      "ram_gb": 64,
-      "storage_gb": 1000,
-      "price_ils": 7000,
-      "deal_price_ils": 6720,
-      "deal_label": "6,720 ₪ (4% Card Disc.)",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Modular / Semi-Modular",
-      "upgradability_score": 7.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.itoutlet.co.il/items/9250077-%D7%9E%D7%97%D7%A9%D7%91-%D7%9C%D7%A2%D7%A8%D7%99%D7%9B%D7%94-%D7%92%D7%A8%D7%A4%D7%99%D7%AA-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Dell-Precision-5570-i9-64GB-1TB-SSD-",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/23823231/show/dd4dc24f982df7d98e47c4c74cfc7830.jpg",
-      "screen_size_in": 15.6,
-      "weight_kg": 1.95,
-      "battery_wh": 90,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "chassis_decoder",
-      "weight_source": "chassis_decoder",
-      "battery_source": "chassis_decoder",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     }
   ],
   "ecology": [
-    {
-      "store": "Ecology Computers",
-      "title": "HP EliteBook x360 830 G8 Touch i7 16GB 512GB",
-      "brand": "HP",
-      "series": "EliteBook",
-      "model": "HP EliteBook x360 830 G8 Touch i7 16GB 512GB",
-      "cpu": "Core i7 (11th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 512,
-      "price_ils": 2199,
-      "deal_price_ils": 2199,
-      "deal_label": "2,199 ₪ (24M Warranty)",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Soldered (Fixed)",
-      "upgradability_score": 5.0,
-      "warranty_months": 24,
-      "stock_status": "🟢 In Stock (24M Warranty)",
-      "url": "https://www.ecommunity.org.il/lti71030g8_touch",
-      "gpu": "Intel Iris Xe",
-      "is_touch": true,
-      "is_2in1": true,
-      "image_url": "",
-      "screen_size_in": 13.3,
-      "weight_kg": 1.35,
-      "battery_wh": 51,
-      "ram_gen": "LPDDR4x",
-      "ram_source": "chassis_decoder",
-      "screen_source": "chassis_decoder",
-      "weight_source": "chassis_decoder",
-      "battery_source": "chassis_decoder",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-07"
-    },
     {
       "store": "Ecology Computers",
       "title": "Dell Latitude 5410 i5 8GB 240GB",
@@ -1330,7 +1295,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Ecology Computers",
@@ -1365,7 +1330,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Ecology Computers",
@@ -1400,7 +1365,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Ecology Computers",
@@ -1435,7 +1400,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Ecology Computers",
@@ -1470,7 +1435,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     }
   ],
   "lts": [
@@ -1507,7 +1472,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "LaptopTech LTS",
@@ -1542,7 +1507,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "LaptopTech LTS",
@@ -1577,7 +1542,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "LaptopTech LTS",
@@ -1612,7 +1577,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "LaptopTech LTS",
@@ -1647,7 +1612,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "LaptopTech LTS",
@@ -1682,7 +1647,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "LaptopTech LTS",
@@ -1717,7 +1682,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "LaptopTech LTS",
@@ -1752,7 +1717,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "LaptopTech LTS",
@@ -1787,7 +1752,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     }
   ],
   "recomp": [
@@ -4778,7 +4743,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -4813,7 +4778,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -4848,7 +4813,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -4883,7 +4848,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -4918,7 +4883,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -4953,7 +4918,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -4988,7 +4953,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5023,7 +4988,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5058,7 +5023,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5093,7 +5058,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5128,7 +5093,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5163,7 +5128,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5198,7 +5163,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5233,7 +5198,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5268,7 +5233,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5303,7 +5268,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5338,7 +5303,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5373,7 +5338,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5408,7 +5373,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5443,7 +5408,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5478,7 +5443,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5513,7 +5478,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5548,7 +5513,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5583,7 +5548,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5618,7 +5583,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5653,7 +5618,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5688,7 +5653,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5723,7 +5688,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5758,7 +5723,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5793,7 +5758,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5828,7 +5793,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5863,7 +5828,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5898,7 +5863,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5933,7 +5898,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -5968,7 +5933,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6003,7 +5968,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6038,7 +6003,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6073,7 +6038,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6108,7 +6073,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6143,7 +6108,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6178,7 +6143,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6213,7 +6178,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6248,7 +6213,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6283,7 +6248,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6318,7 +6283,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6353,7 +6318,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6388,7 +6353,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6423,7 +6388,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6458,7 +6423,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6493,7 +6458,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6528,7 +6493,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6563,7 +6528,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6598,7 +6563,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6633,7 +6598,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6668,7 +6633,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6703,7 +6668,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6738,7 +6703,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6773,7 +6738,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6808,7 +6773,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Volt",
@@ -6843,7 +6808,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     }
   ],
   "ofekpc": [
@@ -6880,7 +6845,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Ofek PC",
@@ -6915,7 +6880,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Ofek PC",
@@ -6950,7 +6915,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Ofek PC",
@@ -6985,7 +6950,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Ofek PC",
@@ -7020,7 +6985,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "Ofek PC",
@@ -7055,7 +7020,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     }
   ],
   "ktwo": [
@@ -7794,7 +7759,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -7829,7 +7794,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -7864,7 +7829,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -7899,7 +7864,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -7934,7 +7899,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -7969,7 +7934,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -8004,7 +7969,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -8039,7 +8004,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -8074,7 +8039,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -8109,7 +8074,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -8144,7 +8109,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -8179,7 +8144,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -8214,7 +8179,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -8249,7 +8214,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -8284,7 +8249,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -8319,7 +8284,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -8354,7 +8319,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -8389,7 +8354,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -8424,7 +8389,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "SuperPrice",
@@ -8459,7 +8424,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     }
   ],
   "pcil": [
@@ -8496,7 +8461,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "PC-Online (PCIL)",
@@ -8531,7 +8496,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "PC-Online (PCIL)",
@@ -8566,7 +8531,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     },
     {
       "store": "PC-Online (PCIL)",
@@ -8601,7 +8566,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08"
     }
   ],
   "ivory": [
