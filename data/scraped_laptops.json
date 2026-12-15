@@ -33,7 +33,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -68,7 +68,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -103,7 +103,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -138,7 +138,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -173,7 +173,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -208,42 +208,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "IT Outlet",
-      "title": "HP EliteBook 840 G8 i7/16GB/512GB SSD",
-      "brand": "HP",
-      "series": "EliteBook",
-      "model": "HP EliteBook 840 G8 i7",
-      "cpu": "Core i7 (11th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 512,
-      "price_ils": 2400,
-      "deal_price_ils": 2300,
-      "deal_label": "2,300 ₪ (100 ₪ Coupon)",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "2x SODIMM Slots (up to 64GB)",
-      "upgradability_score": 9.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.itoutlet.co.il/items/7877972-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-HP-EliteBook-840-G8-i7-16GB-512GB-SSD",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/16440754/show/0ef9b86ae525719f370035e729d66a21.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.35,
-      "battery_wh": 51,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "chassis_decoder",
-      "weight_source": "chassis_decoder",
-      "battery_source": "chassis_decoder",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -278,7 +243,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -313,7 +278,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -348,7 +313,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -383,7 +348,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -418,7 +383,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -453,42 +418,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "IT Outlet",
-      "title": "Dell Latitude 5431 i7/32GB/512GB SSD",
-      "brand": "Dell",
-      "series": "Latitude",
-      "model": "Dell Latitude 5431 i7",
-      "cpu": "Core i7 (12th Gen)",
-      "ram_gb": 32,
-      "storage_gb": 512,
-      "price_ils": 3000,
-      "deal_price_ils": 2880,
-      "deal_label": "2,880 ₪ (4% Card Disc.)",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "2x SODIMM Slots (up to 64GB)",
-      "upgradability_score": 9.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.itoutlet.co.il/items/9738542-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Dell-Latitude-5431-i7-32GB-512GB-SSD-",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/32641195/show/b5aee8d75d9d1957b380546edd02d87f.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.55,
-      "battery_wh": 68,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "chassis_decoder",
-      "weight_source": "chassis_decoder",
-      "battery_source": "chassis_decoder",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -523,7 +453,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -558,7 +488,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -593,7 +523,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -628,7 +558,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -663,7 +593,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -698,7 +628,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -733,7 +663,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -768,7 +698,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -803,7 +733,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -838,7 +768,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -873,7 +803,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -908,7 +838,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -943,42 +873,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "IT Outlet",
-      "title": "Lenovo ThinkPad P1 Gen 5 i7/32GB/1TB SSD",
-      "brand": "Lenovo",
-      "series": "ThinkPad",
-      "model": "Lenovo ThinkPad P1 Gen 5 i7",
-      "cpu": "Core i7 (5th Gen)",
-      "ram_gb": 32,
-      "storage_gb": 1000,
-      "price_ils": 4500,
-      "deal_price_ils": 4320,
-      "deal_label": "4,320 ₪ (4% Card Disc.)",
-      "storage_type": "⚡ Dual M.2 PCIe NVMe Slots",
-      "ram_type": "2x SODIMM Slots (up to 64GB)",
-      "upgradability_score": 9.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.itoutlet.co.il/items/9875692-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-%D7%9C%D7%A2%D7%A8%D7%99%D7%9B%D7%94-%D7%92%D7%A8%D7%A4%D7%99%D7%AA-Lenovo-ThinkPad-P1-Gen-5-i7-32GB-1TB-SSD",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/33476907/show/55f93a41cf8b5d35ae1fef27160dd20b.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 2.05,
-      "battery_wh": 54,
-      "ram_gen": "DDR3L",
-      "ram_source": "chassis_decoder",
-      "screen_source": "fallback_estimate",
-      "weight_source": "chassis_decoder",
-      "battery_source": "fallback_estimate",
-      "confidence_level": "estimated",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -1013,7 +908,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -1048,7 +943,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -1083,7 +978,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -1118,7 +1013,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -1153,7 +1048,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -1188,7 +1083,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -1223,7 +1118,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "IT Outlet",
@@ -1258,7 +1153,112 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "IT Outlet",
+      "title": "Dell Precision 5680 i7/32GB/1TB SSD",
+      "brand": "Dell",
+      "series": "Precision",
+      "model": "Dell Precision 5680 i7",
+      "cpu": "Core i7",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "price_ils": 7000,
+      "deal_price_ils": 6720,
+      "deal_label": "6,720 ₪ (4% Card Disc.)",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.itoutlet.co.il/items/9875926-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Dell-Precision-5680-i7-32GB-1TB-SSD-",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/33478003/show/a198ceec29416fdbe9256be6d3f369e7.jpg",
+      "screen_size_in": 16.0,
+      "weight_kg": 1.95,
+      "battery_wh": 90,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "chassis_decoder",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "IT Outlet",
+      "title": "Lenovo ThinkPad P1 Gen 6 i7/64GB/1TB SSD",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "Lenovo ThinkPad P1 Gen 6 i7",
+      "cpu": "Core i7 (6th Gen)",
+      "ram_gb": 64,
+      "storage_gb": 1000,
+      "price_ils": 7500,
+      "deal_price_ils": 7200,
+      "deal_label": "7,200 ₪ (4% Card Disc.)",
+      "storage_type": "⚡ Dual M.2 PCIe NVMe Slots",
+      "ram_type": "2x SODIMM Slots (up to 64GB)",
+      "upgradability_score": 9.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.itoutlet.co.il/items/7684679-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-%D7%9C%D7%A2%D7%A8%D7%99%D7%9B%D7%94-%D7%92%D7%A8%D7%A4%D7%99%D7%AA-Lenovo-ThinkPad-P1-Gen-6-i7-64GB-1TB-SSD",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/16048572/show/106e66234e5a3364a2b3b15fae360326.jpg",
+      "screen_size_in": 14.0,
+      "weight_kg": 2.05,
+      "battery_wh": 54,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "fallback_estimate",
+      "weight_source": "chassis_decoder",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "IT Outlet",
+      "title": "Lenovo ThinkPad P1 Gen 6 i7/64GB/1TB SSD",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "Lenovo ThinkPad P1 Gen 6 i7",
+      "cpu": "Core i7 (6th Gen)",
+      "ram_gb": 64,
+      "storage_gb": 1000,
+      "price_ils": 8000,
+      "deal_price_ils": 7680,
+      "deal_label": "7,680 ₪ (4% Card Disc.)",
+      "storage_type": "⚡ Dual M.2 PCIe NVMe Slots",
+      "ram_type": "2x SODIMM Slots (up to 64GB)",
+      "upgradability_score": 9.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.itoutlet.co.il/items/9824047-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-%D7%9C%D7%A2%D7%A8%D7%99%D7%9B%D7%94-%D7%92%D7%A8%D7%A4%D7%99%D7%AA-Lenovo-ThinkPad-P1-Gen-6-i7-64GB-1TB-SSD",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/33128506/show/9d6964d3d5dc28a1eb8bc6d8241b48e3.jpg",
+      "screen_size_in": 14.0,
+      "weight_kg": 2.05,
+      "battery_wh": 54,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "fallback_estimate",
+      "weight_source": "chassis_decoder",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
     }
   ],
   "ecology": [
@@ -1295,7 +1295,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Ecology Computers",
@@ -1330,7 +1330,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Ecology Computers",
@@ -1365,7 +1365,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Ecology Computers",
@@ -1400,7 +1400,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Ecology Computers",
@@ -1435,7 +1435,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     }
   ],
   "lts": [
@@ -1472,7 +1472,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "LaptopTech LTS",
@@ -1507,7 +1507,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "LaptopTech LTS",
@@ -1542,7 +1542,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "LaptopTech LTS",
@@ -1577,7 +1577,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "LaptopTech LTS",
@@ -1612,7 +1612,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "LaptopTech LTS",
@@ -1647,7 +1647,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "LaptopTech LTS",
@@ -1682,7 +1682,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "LaptopTech LTS",
@@ -1717,7 +1717,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "LaptopTech LTS",
@@ -1752,7 +1752,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     }
   ],
   "recomp": [
@@ -2036,7 +2036,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-10"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Olam HaKolnoa",
@@ -2071,7 +2071,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-10"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Olam HaKolnoa",
@@ -2106,7 +2106,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-10"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Olam HaKolnoa",
@@ -2141,7 +2141,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-10"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Olam HaKolnoa",
@@ -2176,7 +2176,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-10"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Olam HaKolnoa",
@@ -2211,7 +2211,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-10"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Olam HaKolnoa",
@@ -2246,42 +2246,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-10"
-    },
-    {
-      "store": "Olam HaKolnoa",
-      "title": "מחשב נייד 840G3 מעבד I5 דור 6 דיסק 256 זיכרון 8GB חלונות 10 פרו מחודש אייץ’ פי HP",
-      "brand": "HP",
-      "series": "Business Series",
-      "model": "מחשב נייד 840G3 מעבד I5 דור 6 דיסק 256 זיכרון 8GB חלונות 10 פרו מחודש אייץ’ פי HP",
-      "cpu": "Core i5 (6th Gen)",
-      "ram_gb": 8,
-      "storage_gb": 256,
-      "price_ils": 1099,
-      "deal_price_ils": 1099,
-      "deal_label": "1,099 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "2x SODIMM Slots (up to 64GB)",
-      "upgradability_score": 9.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-840g3-%d7%9e%d7%a2%d7%91%d7%93-i5-%d7%93%d7%95%d7%a8-6-%d7%93%d7%99%d7%a1%d7%a7-256-%d7%96%d7%99%d7%9b%d7%a8%d7%95%d7%9f-8gb-%d7%97%d7%9c%d7%95%d7%a0/",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2025/11/HP.jpg?fit=207%2C40&#038;ssl=1",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.5,
-      "battery_wh": 50,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "chassis_decoder",
-      "weight_source": "fallback_estimate",
-      "battery_source": "fallback_estimate",
-      "confidence_level": "estimated",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-10"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Olam HaKolnoa",
@@ -2316,7 +2281,42 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-10"
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד 840G3 מעבד I5 דור 6 דיסק 256 זיכרון 8GB חלונות 10 פרו מחודש אייץ’ פי HP",
+      "brand": "HP",
+      "series": "Business Series",
+      "model": "מחשב נייד 840G3 מעבד I5 דור 6 דיסק 256 זיכרון 8GB חלונות 10 פרו מחודש אייץ’ פי HP",
+      "cpu": "Core i5 (6th Gen)",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "price_ils": 1099,
+      "deal_price_ils": 1099,
+      "deal_label": "1,099 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "2x SODIMM Slots (up to 64GB)",
+      "upgradability_score": 9.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-840g3-%d7%9e%d7%a2%d7%91%d7%93-i5-%d7%93%d7%95%d7%a8-6-%d7%93%d7%99%d7%a1%d7%a7-256-%d7%96%d7%99%d7%9b%d7%a8%d7%95%d7%9f-8gb-%d7%97%d7%9c%d7%95%d7%a0/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2025/11/HP.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.5,
+      "battery_wh": 50,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "fallback_estimate",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Olam HaKolnoa",
@@ -2351,42 +2351,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-10"
-    },
-    {
-      "store": "Olam HaKolnoa",
-      "title": "מחשב נייד Latitude 5410 i5-GEN 10 256/16GB 14 W11 עם אופיס מחודש דל DELL",
-      "brand": "Dell",
-      "series": "Latitude",
-      "model": "מחשב נייד Latitude 5410 i5-GEN 10 256",
-      "cpu": "Core i5 (10th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 512,
-      "price_ils": 1590,
-      "deal_price_ils": 1590,
-      "deal_label": "1,590 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "2x SODIMM Slots (up to 64GB)",
-      "upgradability_score": 9.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-latitude-5410-i5-gen-10-256-16gb-14-w11-%d7%a2%d7%9d-%d7%90%d7%95%d7%a4%d7%99%d7%a1-%d7%9e%d7%97%d7%95%d7%93%d7%a9-%d7%93%d7%9c-dell/",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.55,
-      "battery_wh": 45,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "chassis_decoder",
-      "weight_source": "chassis_decoder",
-      "battery_source": "chassis_decoder",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-10"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Olam HaKolnoa",
@@ -2421,33 +2386,33 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-10"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Olam HaKolnoa",
-      "title": "מחשב נייד T490S I7 32GB 512GB מסך 14 מחודש לנובו LENOVO",
-      "brand": "Lenovo",
-      "series": "Business Series",
-      "model": "מחשב נייד T490S I7 32GB 512GB מסך 14 מחודש לנובו LENOVO",
-      "cpu": "Core i7 (8th Gen)",
-      "ram_gb": 32,
+      "title": "מחשב נייד Latitude 5410 i5-GEN 10 256/16GB 14 W11 עם אופיס מחודש דל DELL",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "מחשב נייד Latitude 5410 i5-GEN 10 256",
+      "cpu": "Core i5 (10th Gen)",
+      "ram_gb": 16,
       "storage_gb": 512,
-      "price_ils": 2199,
-      "deal_price_ils": 2199,
-      "deal_label": "2,199 ₪",
+      "price_ils": 1590,
+      "deal_price_ils": 1590,
+      "deal_label": "1,590 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "1x Soldered + 1x SODIMM Slot (max 48GB)",
-      "upgradability_score": 7.5,
+      "ram_type": "2x SODIMM Slots (up to 64GB)",
+      "upgradability_score": 9.0,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-t490s-i7-32gb-512gb-%d7%9e%d7%a1%d7%9a-14-%d7%9e%d7%97%d7%95%d7%93%d7%a9-%d7%9c%d7%a0%d7%95%d7%91%d7%95-lenovo/",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-latitude-5410-i5-gen-10-256-16gb-14-w11-%d7%a2%d7%9d-%d7%90%d7%95%d7%a4%d7%99%d7%a1-%d7%9e%d7%97%d7%95%d7%93%d7%a9-%d7%93%d7%9c-dell/",
       "gpu": "Integrated",
       "is_touch": false,
       "is_2in1": false,
-      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2024/12/LENOVO_LOGO.png?fit=207%2C40&#038;ssl=1",
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
       "screen_size_in": 14.0,
-      "weight_kg": 1.35,
-      "battery_wh": 57,
+      "weight_kg": 1.55,
+      "battery_wh": 45,
       "ram_gen": "DDR4",
       "ram_source": "chassis_decoder",
       "screen_source": "chassis_decoder",
@@ -2456,7 +2421,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-10"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Olam HaKolnoa",
@@ -2491,7 +2456,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-10"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Olam HaKolnoa",
@@ -2526,42 +2491,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-10"
-    },
-    {
-      "store": "Olam HaKolnoa",
-      "title": "מחשב נייד Latitude 7420 i5-1135G7 256GB SSD 16GB 14 W11 Pro דל מחודש DELL",
-      "brand": "Dell",
-      "series": "Latitude",
-      "model": "מחשב נייד Latitude 7420 i5-1135G7 256GB SSD 16GB 14 W11 Pro דל מחודש DELL",
-      "cpu": "Core i5 (11th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 256,
-      "price_ils": 1750,
-      "deal_price_ils": 1750,
-      "deal_label": "1,750 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Soldered (Fixed)",
-      "upgradability_score": 5.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-latitude-7420-i5-1135g7-256gb-ssd-16gb-14-w11-pro-%d7%93%d7%9c-%d7%9e%d7%97%d7%95%d7%93%d7%a9-dell/",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.22,
-      "battery_wh": 63,
-      "ram_gen": "LPDDR4x",
-      "ram_source": "chassis_decoder",
-      "screen_source": "chassis_decoder",
-      "weight_source": "chassis_decoder",
-      "battery_source": "chassis_decoder",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-10"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Olam HaKolnoa",
@@ -2596,7 +2526,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-10"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Olam HaKolnoa",
@@ -2618,11 +2548,81 @@
       "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-%d7%9e%d7%92%d7%a2-%d7%9b%d7%95%d7%9c%d7%9c-%d7%aa%d7%99%d7%a7-latitude-5420-i5-1145g7-256gb-16gb-%d7%93%d7%9c-%d7%9e%d7%97%d7%95%d7%93%d7%a9-dell/",
       "gpu": "Integrated",
       "is_touch": true,
-      "is_2in1": true,
+      "is_2in1": false,
       "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
-      "screen_size_in": 15.6,
+      "screen_size_in": 14.0,
       "weight_kg": 1.55,
       "battery_wh": 63,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "chassis_decoder",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד Laittude 7410 עם מעבד I5 דור 10 זיכרון 16GB ודיסק 256 מחודש דל DELL",
+      "brand": "Dell",
+      "series": "Business Series",
+      "model": "מחשב נייד Laittude 7410 עם מעבד I5 דור 10 זיכרון 16GB ודיסק 256 מחודש דל DELL",
+      "cpu": "Core i5 (10th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 256,
+      "price_ils": 1449,
+      "deal_price_ils": 1449,
+      "deal_label": "1,449 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Soldered (Fixed)",
+      "upgradability_score": 5.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-laittude-7410-%d7%a2%d7%9d-%d7%9e%d7%a2%d7%91%d7%93-i5-%d7%93%d7%95%d7%a8-10-%d7%96%d7%99%d7%9b%d7%a8%d7%95%d7%9f-16gb-%d7%95%d7%93%d7%99%d7%a1%d7%a7/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.35,
+      "battery_wh": 50,
+      "ram_gen": "LPDDR4x",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד מחודש T490 מעבד I5 דור 10 זיכרון 16GB ודיסק 256 11WIN PRO לנובו LENOVO",
+      "brand": "Lenovo",
+      "series": "Latitude",
+      "model": "מחשב נייד מחודש T490 מעבד I5 דור 10 זיכרון 16GB ודיסק 256 11WIN PRO לנובו LENOVO",
+      "cpu": "Core i5 (10th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 256,
+      "price_ils": 1599,
+      "deal_price_ils": 1599,
+      "deal_label": "1,599 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "2x SODIMM Slots (up to 64GB)",
+      "upgradability_score": 9.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-%d7%9e%d7%97%d7%95%d7%93%d7%a9-t490-%d7%9e%d7%a2%d7%91%d7%93-i5-%d7%93%d7%95%d7%a8-10-%d7%96%d7%99%d7%9b%d7%a8%d7%95%d7%9f-16gb-%d7%95%d7%93%d7%99/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": true,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2024/12/LENOVO_LOGO.png?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 15.6,
+      "weight_kg": 1.55,
+      "battery_wh": 51,
       "ram_gen": "DDR4",
       "ram_source": "chassis_decoder",
       "screen_source": "listing_explicit",
@@ -2631,7 +2631,777 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-10"
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד Latitude 7400 i7-8665U/16GB/512GB SSD/W11 14 מחודש דל DELL",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "מחשב נייד Latitude 7400 i7-8665U",
+      "cpu": "Core i7 (8th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "price_ils": 1699,
+      "deal_price_ils": 1699,
+      "deal_label": "1,699 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-latitude-7400-i7-8665u-16gb-512gb-ssd-w10-14-%d7%9e%d7%97%d7%95%d7%93%d7%a9-%d7%93%d7%9c-dell/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.35,
+      "battery_wh": 50,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד Precision 5560 i5-11Gen 256GB 16GB 15.6  NVIDIA T1200 WIN11 D5560 דל מחודש DELL",
+      "brand": "Dell",
+      "series": "Precision",
+      "model": "מחשב נייד Precision 5560 i5-11Gen 256GB 16GB 15.6  NVIDIA T1200 WIN11 D5560 דל מחודש DELL",
+      "cpu": "Intel Core 2 Duo",
+      "ram_gb": 16,
+      "storage_gb": 256,
+      "price_ils": 1890,
+      "deal_price_ils": 1890,
+      "deal_label": "1,890 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-precision-5560-i5-11gen-256gb-16gb-15-6-nvidia-t1200-win11-d5560-%d7%93%d7%9c-%d7%9e%d7%97%d7%95%d7%93%d7%a9-dell/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 15.6,
+      "weight_kg": 1.95,
+      "battery_wh": 90,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "listing_explicit",
+      "weight_source": "chassis_decoder",
+      "battery_source": "chassis_decoder",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד X1 YOGA I7 דיסק 256 זיכרון 8GB צבע אדום מחודש לנובו LENOVO מסך מגע מסתובב",
+      "brand": "Lenovo",
+      "series": "Business Series",
+      "model": "מחשב נייד X1 YOGA I7 דיסק 256 זיכרון 8GB צבע אדום מחודש לנובו LENOVO מסך מגע מסתובב",
+      "cpu": "Core i7",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "price_ils": 1699,
+      "deal_price_ils": 1699,
+      "deal_label": "1,699 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-x1-yoga-i7-%d7%93%d7%99%d7%a1%d7%a7-256-%d7%96%d7%99%d7%9b%d7%a8%d7%95%d7%9f-8gb-%d7%a6%d7%91%d7%a2-%d7%90%d7%93%d7%95%d7%9d-%d7%9e%d7%97%d7%95%d7%93/",
+      "gpu": "Integrated",
+      "is_touch": true,
+      "is_2in1": true,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2024/12/LENOVO_LOGO.png?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.5,
+      "battery_wh": 50,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "fallback_estimate",
+      "weight_source": "fallback_estimate",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד X1 YOGA I7 דיסק 256 זיכרון 8GB צבע ורד מחודש לנובו LENOVO מסך מגע מסתובב",
+      "brand": "Lenovo",
+      "series": "Business Series",
+      "model": "מחשב נייד X1 YOGA I7 דיסק 256 זיכרון 8GB צבע ורד מחודש לנובו LENOVO מסך מגע מסתובב",
+      "cpu": "Core i7",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "price_ils": 1699,
+      "deal_price_ils": 1699,
+      "deal_label": "1,699 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-x1-yoga-i7-%d7%93%d7%99%d7%a1%d7%a7-256-%d7%96%d7%99%d7%9b%d7%a8%d7%95%d7%9f-8gb-%d7%a6%d7%91%d7%a2-%d7%95%d7%a8%d7%93-%d7%9e%d7%97%d7%95%d7%93%d7%a9/",
+      "gpu": "Integrated",
+      "is_touch": true,
+      "is_2in1": true,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2024/12/LENOVO_LOGO.png?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.5,
+      "battery_wh": 50,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "fallback_estimate",
+      "weight_source": "fallback_estimate",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד 14″ דל מעבד I7 מסך מגע 16/512GB מחודש DELL",
+      "brand": "Dell",
+      "series": "Business Series",
+      "model": "מחשב נייד 14″ דל מעבד I7 מסך מגע 16",
+      "cpu": "Core i7",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "price_ils": 1799,
+      "deal_price_ils": 1799,
+      "deal_label": "1,799 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-14-%d7%93%d7%9c-%d7%9e%d7%a2%d7%91%d7%93-i7-%d7%9e%d7%a1%d7%9a-%d7%9e%d7%92%d7%a2-16-512gb-%d7%9e%d7%97%d7%95%d7%93%d7%a9-dell/",
+      "gpu": "Integrated",
+      "is_touch": true,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.5,
+      "battery_wh": 50,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "fallback_estimate",
+      "weight_source": "fallback_estimate",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד T14S עם מעבד I7 דור 10 זיכרון 32GB ודיסק 256 חלונות 11 פרו מחודש לנובו Lenovo",
+      "brand": "Lenovo",
+      "series": "Business Series",
+      "model": "מחשב נייד T14S עם מעבד I7 דור 10 זיכרון 32GB ודיסק 256 חלונות 11 פרו מחודש לנובו Lenovo",
+      "cpu": "Core i7 (10th Gen)",
+      "ram_gb": 32,
+      "storage_gb": 256,
+      "price_ils": 2299,
+      "deal_price_ils": 2299,
+      "deal_label": "2,299 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Soldered (Fixed)",
+      "upgradability_score": 5.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-t14s-%d7%a2%d7%9d-%d7%9e%d7%a2%d7%91%d7%93-i7-%d7%93%d7%95%d7%a8-10-%d7%96%d7%99%d7%9b%d7%a8%d7%95%d7%9f-32gb-%d7%95%d7%93%d7%99%d7%a1%d7%a7-256/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2024/12/LENOVO_LOGO.png?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.35,
+      "battery_wh": 57,
+      "ram_gen": "LPDDR4x",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "chassis_decoder",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד Precision 3570 MOBILE WORKSTATION i7-1265U 512GB 16GB WIN11 Pro NVIDIA מחודש דל DELL",
+      "brand": "Dell",
+      "series": "Precision",
+      "model": "מחשב נייד Precision 3570 MOBILE WORKSTATION i7-1265U 512GB 16GB WIN11 Pro NVIDIA מחודש דל DELL",
+      "cpu": "Core i7 (12th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "price_ils": 2990,
+      "deal_price_ils": 2990,
+      "deal_label": "2,990 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-precision-3570-mobile-workstation-i7-1265u-512gb-16gb-win11-pro-nvidia-%d7%9e%d7%97%d7%95%d7%93%d7%a9-%d7%93%d7%9c-dell/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 15.6,
+      "weight_kg": 1.95,
+      "battery_wh": 90,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "chassis_decoder",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד Latitude 5490 מעבד I5 זיכרון 8GB דיסק 512 מסך 14 WIN10 דל מחודש DELL",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "מחשב נייד Latitude 5490 מעבד I5 זיכרון 8GB דיסק 512 מסך 14 WIN10 דל מחודש DELL",
+      "cpu": "Core i5 (8th Gen)",
+      "ram_gb": 8,
+      "storage_gb": 512,
+      "price_ils": 1312,
+      "deal_price_ils": 1312,
+      "deal_label": "1,312 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-latitude-5490-%d7%9e%d7%a2%d7%91%d7%93-i5-%d7%96%d7%99%d7%9b%d7%a8%d7%95%d7%9f-8gb-%d7%93%d7%99%d7%a1%d7%a7-512-%d7%9e%d7%a1%d7%9a-14-win11-%d7%93/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.55,
+      "battery_wh": 50,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד 840G7 מעבד I5 דור 10 זיכרון 16GB ודיסק 512 WIN11 פרו מחודש אייץ פי HP",
+      "brand": "HP",
+      "series": "Business Series",
+      "model": "מחשב נייד 840G7 מעבד I5 דור 10 זיכרון 16GB ודיסק 512 WIN11 פרו מחודש אייץ פי HP",
+      "cpu": "Core i5 (10th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "price_ils": 1998,
+      "deal_price_ils": 1998,
+      "deal_label": "1,998 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "2x SODIMM Slots (up to 64GB)",
+      "upgradability_score": 9.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-840g7-%d7%9e%d7%a2%d7%91%d7%93-i5-%d7%93%d7%95%d7%a8-10-%d7%96%d7%99%d7%9b%d7%a8%d7%95%d7%9f-16gb-%d7%95%d7%93%d7%99%d7%a1%d7%a7-512-win11-%d7%a4/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2025/11/HP.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.5,
+      "battery_wh": 50,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "fallback_estimate",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד ThinkPad T490 מעבד I5 דור 8 זיכרון 16GB דיסק 256GB WIN 11 פרו לנובו LENOVO מחודש",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "מחשב נייד ThinkPad T490 מעבד I5 דור 8 זיכרון 16GB דיסק 256GB WIN 11 פרו לנובו LENOVO מחודש",
+      "cpu": "Core i5 (8th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 256,
+      "price_ils": 1490,
+      "deal_price_ils": 1490,
+      "deal_label": "1,490 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-thinkpad-t490-%d7%9e%d7%a2%d7%91%d7%93-i5-%d7%93%d7%95%d7%a8-8-%d7%96%d7%99%d7%9b%d7%a8%d7%95%d7%9f-16gb-%d7%93%d7%99%d7%a1%d7%a7-256gb-win-11-%d7%a4/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2024/12/LENOVO_LOGO.png?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.55,
+      "battery_wh": 51,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "chassis_decoder",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד EliteBook 640 G9 i7-12Gen 512GB 16GB 14 WIN11 אייץ פי מחודש HP",
+      "brand": "HP",
+      "series": "EliteBook",
+      "model": "מחשב נייד EliteBook 640 G9 i7-12Gen 512GB 16GB 14 WIN11 אייץ פי מחודש HP",
+      "cpu": "Core i7 (12th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "price_ils": 2349,
+      "deal_price_ils": 2349,
+      "deal_label": "2,349 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-elitebook-640-g9-i7-12gen-512gb-16gb-14-win11-%d7%90%d7%99%d7%99%d7%a5-%d7%a4%d7%99-%d7%9e%d7%97%d7%95%d7%93%d7%a9-hp/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2025/11/HP.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.5,
+      "battery_wh": 50,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד מעבד I7 דור 10 זיכרון 16 דיסק 256 WIN11 מחודש דל Dell Latitude 5410",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "מחשב נייד מעבד I7 דור 10 זיכרון 16 דיסק 256 WIN11 מחודש דל Dell Latitude 5410",
+      "cpu": "Core i7 (10th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 256,
+      "price_ils": 1699,
+      "deal_price_ils": 1699,
+      "deal_label": "1,699 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "2x SODIMM Slots (up to 64GB)",
+      "upgradability_score": 9.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-%d7%9e%d7%a2%d7%91%d7%93-i7-%d7%93%d7%95%d7%a8-10-%d7%96%d7%99%d7%9b%d7%a8%d7%95%d7%9f-16-%d7%93%d7%99%d7%a1%d7%a7-256-win11-%d7%9e%d7%97%d7%95%d7%93/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.55,
+      "battery_wh": 45,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "chassis_decoder",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד Latitude 7280 Core i7-7600U 512GB SSD 8GB, 12.5 מחודש דל DELL",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "מחשב נייד Latitude 7280 Core i7-7600U 512GB SSD 8GB, 12.5 מחודש דל DELL",
+      "cpu": "Core i7 (7th Gen)",
+      "ram_gb": 8,
+      "storage_gb": 512,
+      "price_ils": 1590,
+      "deal_price_ils": 1590,
+      "deal_label": "1,590 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-latitude-7280-core-i7-7600u-512gb-ssd-8gb-12-5-%d7%9e%d7%97%d7%95%d7%93%d7%a9-%d7%93%d7%9c-dell/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 12.5,
+      "weight_kg": 1.2,
+      "battery_wh": 50,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "listing_explicit",
+      "weight_source": "fallback_estimate",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד עם אופיס 2019 Lenovo X1 Carbon מעבד I7 דור 8 זיכרון 16GB חלונות 11 פרו מחודש לנובו",
+      "brand": "Lenovo",
+      "series": "Business Series",
+      "model": "מחשב נייד עם אופיס 2019 Lenovo X1 Carbon מעבד I7 דור 8 זיכרון 16GB חלונות 11 פרו מחודש לנובו",
+      "cpu": "Core i7 (8th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "price_ils": 2199,
+      "deal_price_ils": 2199,
+      "deal_label": "2,199 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Soldered (Fixed)",
+      "upgradability_score": 5.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-%d7%a2%d7%9d-%d7%90%d7%95%d7%a4%d7%99%d7%a1-2019-lenovo-x1-carbon-%d7%9e%d7%a2%d7%91%d7%93-i7-%d7%93%d7%95%d7%a8-8-%d7%96%d7%99%d7%9b%d7%a8%d7%95/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2024/12/LENOVO_LOGO.png?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.1,
+      "battery_wh": 57,
+      "ram_gen": "LPDDR4x",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "chassis_decoder",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד  X1 carbon i7-11th gen 32GB 512GBSSD לנובו מחודש Lenovo",
+      "brand": "Lenovo",
+      "series": "Business Series",
+      "model": "מחשב נייד  X1 carbon i7-11th gen 32GB 512GBSSD לנובו מחודש Lenovo",
+      "cpu": "Core i7 (11th Gen)",
+      "ram_gb": 32,
+      "storage_gb": 512,
+      "price_ils": 3399,
+      "deal_price_ils": 3399,
+      "deal_label": "3,399 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Soldered (Fixed)",
+      "upgradability_score": 5.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-x1-carbon-i7-11th-gen-32gb-512gbssd-%d7%9c%d7%a0%d7%95%d7%91%d7%95-%d7%9e%d7%97%d7%95%d7%93%d7%a9-lenovo/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2024/12/LENOVO_LOGO.png?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.1,
+      "battery_wh": 57,
+      "ram_gen": "LPDDR4x",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "chassis_decoder",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד Latitude 5320 מעבד I7 דור 11 זיכרון 32GB דיסק 256 WIN11 דל מחודש DELL",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "מחשב נייד Latitude 5320 מעבד I7 דור 11 זיכרון 32GB דיסק 256 WIN11 דל מחודש DELL",
+      "cpu": "Core i7 (11th Gen)",
+      "ram_gb": 32,
+      "storage_gb": 256,
+      "price_ils": 2599,
+      "deal_price_ils": 2599,
+      "deal_label": "2,599 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-latitude-5320-%d7%9e%d7%a2%d7%91%d7%93-i7-%d7%93%d7%95%d7%a8-12-%d7%96%d7%99%d7%9b%d7%a8%d7%95%d7%9f-32gb-%d7%93%d7%99%d7%a1%d7%a7-256-win11-%d7%93/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 13.3,
+      "weight_kg": 1.35,
+      "battery_wh": 50,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד Latitude 5310 13.3 Intel Core i5-10210U 256GB 16GB DDR4 Windows 11 Pro מחודש דל DELL",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "מחשב נייד Latitude 5310 13.3 Intel Core i5-10210U 256GB 16GB DDR4 Windows 11 Pro מחודש דל DELL",
+      "cpu": "Core i5 (10th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 256,
+      "price_ils": 1890,
+      "deal_price_ils": 1890,
+      "deal_label": "1,890 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-latitude-5310-13-3-intel-core-i5-10210u-256gb-16gb-ddr4-windows-11-pro-%d7%9e%d7%97%d7%95%d7%93%d7%a9-%d7%93%d7%9c-dell/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 13.3,
+      "weight_kg": 1.35,
+      "battery_wh": 50,
+      "ram_gen": "DDR4",
+      "ram_source": "listing_explicit",
+      "screen_source": "listing_explicit",
+      "weight_source": "chassis_decoder",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד Latitude 7340 D4279 Core i7-1365U 512GB 32GB 13.3 WIN11 Pro דל מחודש DELL",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "מחשב נייד Latitude 7340 D4279 Core i7-1365U 512GB 32GB 13.3 WIN11 Pro דל מחודש DELL",
+      "cpu": "Core i7 (13th Gen)",
+      "ram_gb": 32,
+      "storage_gb": 512,
+      "price_ils": 3179,
+      "deal_price_ils": 3179,
+      "deal_label": "3,179 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-latitude-7340-d4279-core-i7-1365u-512gb-32gb-13-3-win11-pro-%d7%93%d7%9c-%d7%9e%d7%97%d7%95%d7%93%d7%a9-dell/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 13.3,
+      "weight_kg": 1.2,
+      "battery_wh": 50,
+      "ram_gen": "DDR5",
+      "ram_source": "chassis_decoder",
+      "screen_source": "listing_explicit",
+      "weight_source": "chassis_decoder",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד EliteBook x360 1040 G8 i7-1185G7 32GB 256GB 4317 “14 מחודש אייץ פי HP",
+      "brand": "HP",
+      "series": "EliteBook",
+      "model": "מחשב נייד EliteBook x360 1040 G8 i7-1185G7 32GB 256GB 4317 “14 מחודש אייץ פי HP",
+      "cpu": "Core i7 (11th Gen)",
+      "ram_gb": 32,
+      "storage_gb": 256,
+      "price_ils": 2599,
+      "deal_price_ils": 2599,
+      "deal_label": "2,599 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Soldered (Fixed)",
+      "upgradability_score": 5.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-elitebook-x360-1040-g8-i7-1185g7-32gb-256gb-4317-14-%d7%9e%d7%97%d7%95%d7%93%d7%a9-%d7%90%d7%99%d7%99%d7%a5-%d7%a4%d7%99-hp/",
+      "gpu": "Integrated",
+      "is_touch": true,
+      "is_2in1": true,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2025/11/HP.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.5,
+      "battery_wh": 50,
+      "ram_gen": "LPDDR4x",
+      "ram_source": "chassis_decoder",
+      "screen_source": "fallback_estimate",
+      "weight_source": "fallback_estimate",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד 7440 מעבד I7 דור 13 זיכרון 32GB ודיסק 512SSD WIN 11 פרו מחודש דל DELL",
+      "brand": "Dell",
+      "series": "Business Series",
+      "model": "מחשב נייד 7440 מעבד I7 דור 13 זיכרון 32GB ודיסק 512SSD WIN 11 פרו מחודש דל DELL",
+      "cpu": "Core i7 (13th Gen)",
+      "ram_gb": 32,
+      "storage_gb": 512,
+      "price_ils": 3999,
+      "deal_price_ils": 3999,
+      "deal_label": "3,999 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-7440-%d7%9e%d7%a2%d7%91%d7%93-i7-%d7%93%d7%95%d7%a8-13-%d7%96%d7%99%d7%9b%d7%a8%d7%95%d7%9f-32gb-%d7%95%d7%93%d7%99%d7%a1%d7%a7-512ssd-win-11-%d7%a4/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2026/09/dell-logo-207x40-1.jpg?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.35,
+      "battery_wh": 57,
+      "ram_gen": "DDR5",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "chassis_decoder",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד T14s I5-10 256 16 ThinkPad T14 מחודש לנובו LENOVO",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "מחשב נייד T14s I5-10 256 16 ThinkPad T14 מחודש לנובו LENOVO",
+      "cpu": "Core i5 (10th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "price_ils": 1990,
+      "deal_price_ils": 1990,
+      "deal_label": "1,990 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Soldered (Fixed)",
+      "upgradability_score": 5.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-t14s-i5-10-256-16-thinkpad-t14-%d7%9e%d7%97%d7%95%d7%93%d7%a9-%d7%9c%d7%a0%d7%95%d7%91%d7%95-lenovo/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2024/12/LENOVO_LOGO.png?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.35,
+      "battery_wh": 57,
+      "ram_gen": "LPDDR4x",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "chassis_decoder",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Olam HaKolnoa",
+      "title": "מחשב נייד ThinkPad T480s-i5 Gen8 16GB 256SSD 14 WIN 10 PRO לנובו  מחודש LENOVO",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "מחשב נייד ThinkPad T480s-i5 Gen8 16GB 256SSD 14 WIN 10 PRO לנובו  מחודש LENOVO",
+      "cpu": "Core i5 (8th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 256,
+      "price_ils": 1804,
+      "deal_price_ils": 1804,
+      "deal_label": "1,804 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "2x SODIMM Slots (up to 64GB)",
+      "upgradability_score": 9.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.cwc.co.il/product/%d7%9e%d7%97%d7%a9%d7%91-%d7%a0%d7%99%d7%99%d7%93-thinkpad-t480s-i5-gen8-16gb-256ssd-14-win-10-pro-%d7%9c%d7%a0%d7%95%d7%91%d7%95-lenovo/",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": true,
+      "image_url": "https://i0.wp.com/www.cwc.co.il/wp-content/uploads/2024/12/LENOVO_LOGO.png?fit=207%2C40&#038;ssl=1",
+      "screen_size_in": 15.6,
+      "weight_kg": 1.8,
+      "battery_wh": 54,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "listing_explicit",
+      "weight_source": "fallback_estimate",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
     }
   ],
   "payngo": [
@@ -3518,143 +4288,38 @@
   "p1000": [
     {
       "store": "P1000",
-      "title": "מחשב נייד מסך מגע \"14 DELL Latitude 5420 מחודש",
-      "brand": "Dell",
-      "series": "Latitude",
-      "model": "מחשב נייד מסך מגע \"14 DELL Latitude 5420 מחודש",
-      "cpu": "Core i5 (11th Gen)",
-      "ram_gb": 16,
+      "title": "מחשב מסך מגע \"14 Lenovo Thinkpad T480 i5 מחודש",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "מחשב מסך מגע \"14 Lenovo Thinkpad T480 i5 מחודש",
+      "cpu": "Core i5 (8th Gen)",
+      "ram_gb": 32,
       "storage_gb": 512,
-      "price_ils": 1990,
-      "deal_price_ils": 1990,
-      "deal_label": "1,990 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "2x SODIMM Slots (up to 64GB)",
-      "upgradability_score": 9.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=292799",
-      "gpu": "Integrated",
-      "is_touch": true,
-      "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/292799.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.37,
-      "battery_wh": 63,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "listing_explicit",
-      "battery_source": "listing_explicit",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד מסך מגע \"14 DELL Latitude 5420 מחודש",
-      "brand": "Dell",
-      "series": "Latitude",
-      "model": "מחשב נייד מסך מגע \"14 DELL Latitude 5420 מחודש",
-      "cpu": "Core i5 (11th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 256,
-      "price_ils": 1590,
-      "deal_price_ils": 1590,
-      "deal_label": "1,590 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "2x SODIMM Slots (up to 64GB)",
-      "upgradability_score": 9.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=268051",
-      "gpu": "Integrated",
-      "is_touch": true,
-      "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/268051.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.37,
-      "battery_wh": 63,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "listing_explicit",
-      "battery_source": "listing_explicit",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד 512GB מסך מגע מתהפך \"HP Ultra 5 16 עודפי",
-      "brand": "HP",
-      "series": "Business Series",
-      "model": "מחשב נייד 512GB מסך מגע מתהפך \"HP Ultra 5 16 עודפי",
-      "cpu": "Intel Core Ultra 5",
-      "ram_gb": 16,
-      "storage_gb": 512,
-      "price_ils": 3190,
-      "deal_price_ils": 3190,
-      "deal_label": "3,190 ₪",
+      "price_ils": 2100,
+      "deal_price_ils": 2100,
+      "deal_label": "2,100 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "Modular / Semi-Modular",
       "upgradability_score": 7.5,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=1529308",
+      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=224148",
       "gpu": "Integrated",
       "is_touch": true,
-      "is_2in1": true,
-      "image_url": "https://www.p1000.co.il/media/products/1529308.jpg",
+      "is_2in1": false,
+      "image_url": "https://www.p1000.co.il/media/products/224148.jpg",
       "screen_size_in": 14.0,
-      "weight_kg": 1.88,
-      "battery_wh": 55,
-      "ram_gen": "DDR5",
+      "weight_kg": 1.5,
+      "battery_wh": 50,
+      "ram_gen": "DDR4",
       "ram_source": "chassis_decoder",
-      "screen_source": "fallback_estimate",
-      "weight_source": "listing_explicit",
-      "battery_source": "listing_explicit",
+      "screen_source": "listing_explicit",
+      "weight_source": "fallback_estimate",
+      "battery_source": "fallback_estimate",
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד LENOVO ThinkPad X1 Carbon G8 256GB מחודש",
-      "brand": "Lenovo",
-      "series": "ThinkPad",
-      "model": "מחשב נייד LENOVO ThinkPad X1 Carbon G8 256GB מחודש",
-      "cpu": "Core i5 (11th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 256,
-      "price_ils": 2690,
-      "deal_price_ils": 2690,
-      "deal_label": "2,690 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Soldered (Fixed)",
-      "upgradability_score": 5.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=467235",
-      "gpu": "Integrated",
-      "is_touch": true,
-      "is_2in1": true,
-      "image_url": "https://www.p1000.co.il/media/products/467235.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.09,
-      "battery_wh": 51,
-      "ram_gen": "LPDDR4x",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "listing_explicit",
-      "battery_source": "listing_explicit",
-      "confidence_level": "warning",
-      "weight_warning": "Seller states 1.09kg (likely clamshell typo; 14\" 2-in-1 chassis floor is ~1.36kg)",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "P1000",
@@ -3689,462 +4354,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד \"14 256GB דגם Lenovo T490 מחודש",
-      "brand": "Lenovo",
-      "series": "Business Series",
-      "model": "מחשב נייד \"14 256GB דגם Lenovo T490 מחודש",
-      "cpu": "Core i5 (8th Gen)",
-      "ram_gb": 8,
-      "storage_gb": 256,
-      "price_ils": 1499,
-      "deal_price_ils": 1499,
-      "deal_label": "1,499 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Modular / Semi-Modular",
-      "upgradability_score": 7.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=212338",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/212338.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.57,
-      "battery_wh": 46,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "listing_explicit",
-      "battery_source": "listing_explicit",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד Dell Latitude 5400 14 i5 256GB SSD מחודש",
-      "brand": "Dell",
-      "series": "Latitude",
-      "model": "מחשב נייד Dell Latitude 5400 14 i5 256GB SSD מחודש",
-      "cpu": "Core i5 (8th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 256,
-      "price_ils": 1379,
-      "deal_price_ils": 1379,
-      "deal_label": "1,379 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Modular / Semi-Modular",
-      "upgradability_score": 7.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=208226",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/208226.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.55,
-      "battery_wh": 50,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "chassis_decoder",
-      "weight_source": "chassis_decoder",
-      "battery_source": "fallback_estimate",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד 256GB דגם EliteBook 840 G7 מבית HP מחודש",
-      "brand": "HP",
-      "series": "EliteBook",
-      "model": "מחשב נייד 256GB דגם EliteBook 840 G7 מבית HP מחודש",
-      "cpu": "Core i5 (10th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 256,
-      "price_ils": 1890,
-      "deal_price_ils": 1890,
-      "deal_label": "1,890 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "2x SODIMM Slots (up to 64GB)",
-      "upgradability_score": 9.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=286604",
-      "gpu": "Integrated",
-      "is_touch": true,
-      "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/286604.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.3,
-      "battery_wh": 50,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "listing_explicit",
-      "battery_source": "fallback_estimate",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד \"14 256GB דגם Lenovo Thinkpad L470 מחודש",
-      "brand": "Lenovo",
-      "series": "ThinkPad",
-      "model": "מחשב נייד \"14 256GB דגם Lenovo Thinkpad L470 מחודש",
-      "cpu": "Core i5 (7th Gen)",
-      "ram_gb": 8,
-      "storage_gb": 256,
-      "price_ils": 999,
-      "deal_price_ils": 999,
-      "deal_label": "999 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Modular / Semi-Modular",
-      "upgradability_score": 7.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=422834",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/422834.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.87,
-      "battery_wh": 54,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "listing_explicit",
-      "battery_source": "fallback_estimate",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד DELL LATITUDE 7000 i5-GEN8 256GB מחודש",
-      "brand": "Dell",
-      "series": "Latitude",
-      "model": "מחשב נייד DELL LATITUDE 7000 i5-GEN8 256GB מחודש",
-      "cpu": "Core i5 (8th Gen)",
-      "ram_gb": 8,
-      "storage_gb": 256,
-      "price_ils": 1399,
-      "deal_price_ils": 1399,
-      "deal_label": "1,399 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Modular / Semi-Modular",
-      "upgradability_score": 7.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=211308",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/211308.jpg",
-      "screen_size_in": 12.5,
-      "weight_kg": 1.19,
-      "battery_wh": 60,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "listing_explicit",
-      "battery_source": "listing_explicit",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד Dell Latitude 5420 i5 gen11 256GB מחודש",
-      "brand": "Dell",
-      "series": "Latitude",
-      "model": "מחשב נייד Dell Latitude 5420 i5 gen11 256GB מחודש",
-      "cpu": "Core i5 (11th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 256,
-      "price_ils": 1899,
-      "deal_price_ils": 1899,
-      "deal_label": "1,899 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "2x SODIMM Slots (up to 64GB)",
-      "upgradability_score": 9.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=211312",
-      "gpu": "Integrated",
-      "is_touch": true,
-      "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/211312.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.4,
-      "battery_wh": 63,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "listing_explicit",
-      "battery_source": "listing_explicit",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד \"LENOVO T14 GEN2 I5 256GB 14 מחודש",
-      "brand": "Lenovo",
-      "series": "Business Series",
-      "model": "מחשב נייד \"LENOVO T14 GEN2 I5 256GB 14 מחודש",
-      "cpu": "Core i5 (11th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 256,
-      "price_ils": 2299,
-      "deal_price_ils": 2299,
-      "deal_label": "2,299 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "1x Soldered + 1x SODIMM Slot (max 48GB)",
-      "upgradability_score": 7.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=213511",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/213511.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.5,
-      "battery_wh": 51,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "listing_explicit",
-      "battery_source": "chassis_decoder",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד Dell E6420 I5 2 GEN 128GB SSD מחודש",
-      "brand": "Dell",
-      "series": "Business Series",
-      "model": "מחשב נייד Dell E6420 I5 2 GEN 128GB SSD מחודש",
-      "cpu": "Core i5 (2nd Gen)",
-      "ram_gb": 8,
-      "storage_gb": 128,
-      "price_ils": 999,
-      "deal_price_ils": 999,
-      "deal_label": "999 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Modular / Semi-Modular",
-      "upgradability_score": 7.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=223789",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/223789.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.5,
-      "battery_wh": 50,
-      "ram_gen": "DDR3L",
-      "ram_source": "chassis_decoder",
-      "screen_source": "fallback_estimate",
-      "weight_source": "fallback_estimate",
-      "battery_source": "fallback_estimate",
-      "confidence_level": "estimated",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד i7 GB512 Elitbook G5  840 HP מחודש",
-      "brand": "HP",
-      "series": "Business Series",
-      "model": "מחשב נייד i7 GB512 Elitbook G5  840 HP מחודש",
-      "cpu": "Core i7 (8th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 512,
-      "price_ils": 1599,
-      "deal_price_ils": 1599,
-      "deal_label": "1,599 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "2x SODIMM Slots (up to 64GB)",
-      "upgradability_score": 9.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=316254",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/316254.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.57,
-      "battery_wh": 46,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "chassis_decoder",
-      "weight_source": "listing_explicit",
-      "battery_source": "listing_explicit",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד מסך מגע 2IN1 DELL Latitude 7420 i5 מחודש",
-      "brand": "Dell",
-      "series": "Latitude",
-      "model": "מחשב נייד מסך מגע 2IN1 DELL Latitude 7420 i5 מחודש",
-      "cpu": "Core i5 (11th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 256,
-      "price_ils": 1999,
-      "deal_price_ils": 1999,
-      "deal_label": "1,999 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Soldered (Fixed)",
-      "upgradability_score": 5.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=216717",
-      "gpu": "Integrated",
-      "is_touch": true,
-      "is_2in1": true,
-      "image_url": "https://www.p1000.co.il/media/products/216717.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.18,
-      "battery_wh": 63,
-      "ram_gen": "LPDDR4x",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "listing_explicit",
-      "battery_source": "listing_explicit",
-      "confidence_level": "warning",
-      "weight_warning": "Seller states 1.18kg (likely clamshell typo; 14\" 2-in-1 chassis floor is ~1.36kg)",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד טאצ",
-      "brand": "Dell",
-      "series": "Latitude",
-      "model": "מחשב נייד טאצ",
-      "cpu": "Core i5 (11th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 256,
-      "price_ils": 2299,
-      "deal_price_ils": 2299,
-      "deal_label": "2,299 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Modular / Semi-Modular",
-      "upgradability_score": 7.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=1529087",
-      "gpu": "Integrated",
-      "is_touch": true,
-      "is_2in1": true,
-      "image_url": "https://www.p1000.co.il/media/products/1521212.jpg",
-      "screen_size_in": 13.3,
-      "weight_kg": 1.18,
-      "battery_wh": 63,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "listing_explicit",
-      "battery_source": "listing_explicit",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד Lenovo ThinkPad T14S 256GB מחודש",
-      "brand": "Lenovo",
-      "series": "ThinkPad",
-      "model": "מחשב נייד Lenovo ThinkPad T14S 256GB מחודש",
-      "cpu": "Core i7 (10th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 256,
-      "price_ils": 2390,
-      "deal_price_ils": 2390,
-      "deal_label": "2,390 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Soldered (Fixed)",
-      "upgradability_score": 5.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=1529100",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/1529100.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.48,
-      "battery_wh": 57,
-      "ram_gen": "LPDDR4x",
-      "ram_source": "chassis_decoder",
-      "screen_source": "chassis_decoder",
-      "weight_source": "listing_explicit",
-      "battery_source": "chassis_decoder",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב מסך מגע \"14 Lenovo Thinkpad T480 i5 מחודש",
-      "brand": "Lenovo",
-      "series": "ThinkPad",
-      "model": "מחשב מסך מגע \"14 Lenovo Thinkpad T480 i5 מחודש",
-      "cpu": "Core i5 (8th Gen)",
-      "ram_gb": 32,
-      "storage_gb": 512,
-      "price_ils": 2100,
-      "deal_price_ils": 2100,
-      "deal_label": "2,100 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Modular / Semi-Modular",
-      "upgradability_score": 7.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=224148",
-      "gpu": "Integrated",
-      "is_touch": true,
-      "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/224148.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.5,
-      "battery_wh": 50,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "fallback_estimate",
-      "battery_source": "fallback_estimate",
-      "confidence_level": "estimated",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "P1000",
@@ -4179,7 +4389,77 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "P1000",
+      "title": "מחשב נייד LENOVO ThinkPad X1 Carbon G8 256GB מחודש",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "מחשב נייד LENOVO ThinkPad X1 Carbon G8 256GB מחודש",
+      "cpu": "Core i5 (11th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 256,
+      "price_ils": 2690,
+      "deal_price_ils": 2690,
+      "deal_label": "2,690 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Soldered (Fixed)",
+      "upgradability_score": 5.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=467235",
+      "gpu": "Integrated",
+      "is_touch": true,
+      "is_2in1": true,
+      "image_url": "https://www.p1000.co.il/media/products/467235.jpg",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.09,
+      "battery_wh": 51,
+      "ram_gen": "LPDDR4x",
+      "ram_source": "chassis_decoder",
+      "screen_source": "listing_explicit",
+      "weight_source": "listing_explicit",
+      "battery_source": "listing_explicit",
+      "confidence_level": "warning",
+      "weight_warning": "Seller states 1.09kg (likely clamshell typo; 14\" 2-in-1 chassis floor is ~1.36kg)",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "P1000",
+      "title": "מחשב נייד Dell Latitude 5420 i5 gen11 256GB מחודש",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "מחשב נייד Dell Latitude 5420 i5 gen11 256GB מחודש",
+      "cpu": "Core i5 (11th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 256,
+      "price_ils": 1899,
+      "deal_price_ils": 1899,
+      "deal_label": "1,899 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "2x SODIMM Slots (up to 64GB)",
+      "upgradability_score": 9.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=211312",
+      "gpu": "Integrated",
+      "is_touch": true,
+      "is_2in1": false,
+      "image_url": "https://www.p1000.co.il/media/products/211312.jpg",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.4,
+      "battery_wh": 63,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "listing_explicit",
+      "weight_source": "listing_explicit",
+      "battery_source": "listing_explicit",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "P1000",
@@ -4214,7 +4494,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "P1000",
@@ -4249,33 +4529,33 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "P1000",
-      "title": "מחשב נייד Dell Latitude 5410 i5-10610U 512GB מחודש",
+      "title": "מחשב נייד טאצ",
       "brand": "Dell",
       "series": "Latitude",
-      "model": "מחשב נייד Dell Latitude 5410 i5-10610U 512GB מחודש",
-      "cpu": "Core i5 (10th Gen)",
+      "model": "מחשב נייד טאצ",
+      "cpu": "Core i5 (11th Gen)",
       "ram_gb": 16,
-      "storage_gb": 512,
-      "price_ils": 1999,
-      "deal_price_ils": 1999,
-      "deal_label": "1,999 ₪",
+      "storage_gb": 256,
+      "price_ils": 2299,
+      "deal_price_ils": 2299,
+      "deal_label": "2,299 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "2x SODIMM Slots (up to 64GB)",
-      "upgradability_score": 9.0,
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=213501",
+      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=1529087",
       "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/213501.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.47,
-      "battery_wh": 68,
+      "is_touch": true,
+      "is_2in1": true,
+      "image_url": "https://www.p1000.co.il/media/products/1521212.jpg",
+      "screen_size_in": 13.3,
+      "weight_kg": 1.18,
+      "battery_wh": 63,
       "ram_gen": "DDR4",
       "ram_source": "chassis_decoder",
       "screen_source": "listing_explicit",
@@ -4284,42 +4564,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "P1000",
-      "title": "מחשב נייד DELL LATITUDE i5 256SSD E5550 מחודש",
-      "brand": "Dell",
-      "series": "Latitude",
-      "model": "מחשב נייד DELL LATITUDE i5 256SSD E5550 מחודש",
-      "cpu": "Core i5 (8th Gen)",
-      "ram_gb": 8,
-      "storage_gb": 256,
-      "price_ils": 999,
-      "deal_price_ils": 999,
-      "deal_label": "999 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Modular / Semi-Modular",
-      "upgradability_score": 7.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=216685",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/216685.jpg",
-      "screen_size_in": 15.6,
-      "weight_kg": 1.8,
-      "battery_wh": 54,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "fallback_estimate",
-      "battery_source": "fallback_estimate",
-      "confidence_level": "estimated",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "P1000",
@@ -4354,42 +4599,77 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "P1000",
-      "title": "מחשב נייד DELL Latitude E7450 i5-6200U 256GB מחודש",
+      "title": "מחשב נייד Dell Latitude 5400 14 i5 256GB SSD מחודש",
       "brand": "Dell",
       "series": "Latitude",
-      "model": "מחשב נייד DELL Latitude E7450 i5-6200U 256GB מחודש",
-      "cpu": "Core i5 (6th Gen)",
-      "ram_gb": 8,
+      "model": "מחשב נייד Dell Latitude 5400 14 i5 256GB SSD מחודש",
+      "cpu": "Core i5 (8th Gen)",
+      "ram_gb": 16,
       "storage_gb": 256,
-      "price_ils": 1299,
-      "deal_price_ils": 1299,
-      "deal_label": "1,299 ₪",
+      "price_ils": 1379,
+      "deal_price_ils": 1379,
+      "deal_label": "1,379 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "Modular / Semi-Modular",
       "upgradability_score": 7.5,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=211009",
+      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=208226",
       "gpu": "Integrated",
       "is_touch": false,
       "is_2in1": false,
-      "image_url": "https://www.p1000.co.il/media/products/211009.jpg",
+      "image_url": "https://www.p1000.co.il/media/products/208226.jpg",
       "screen_size_in": 14.0,
-      "weight_kg": 1.5,
-      "battery_wh": 55,
+      "weight_kg": 1.55,
+      "battery_wh": 50,
       "ram_gen": "DDR4",
       "ram_source": "chassis_decoder",
-      "screen_source": "fallback_estimate",
-      "weight_source": "fallback_estimate",
-      "battery_source": "listing_explicit",
-      "confidence_level": "estimated",
+      "screen_source": "chassis_decoder",
+      "weight_source": "chassis_decoder",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "P1000",
+      "title": "מחשב נייד \"LENOVO T14 GEN2 I5 256GB 14 מחודש",
+      "brand": "Lenovo",
+      "series": "Business Series",
+      "model": "מחשב נייד \"LENOVO T14 GEN2 I5 256GB 14 מחודש",
+      "cpu": "Core i5 (11th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 256,
+      "price_ils": 2299,
+      "deal_price_ils": 2299,
+      "deal_label": "2,299 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "1x Soldered + 1x SODIMM Slot (max 48GB)",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=213511",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://www.p1000.co.il/media/products/213511.jpg",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.5,
+      "battery_wh": 51,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "listing_explicit",
+      "weight_source": "listing_explicit",
+      "battery_source": "chassis_decoder",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "P1000",
@@ -4424,30 +4704,275 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "P1000",
-      "title": "מחשב נייד Latitude 7420 i7 256GB מבית DELL מחודש",
+      "title": "מחשב נייד Dell Latitude 5410 i5-10610U 512GB מחודש",
       "brand": "Dell",
       "series": "Latitude",
-      "model": "מחשב נייד Latitude 7420 i7 256GB מבית DELL מחודש",
-      "cpu": "Core i7 (11th Gen)",
+      "model": "מחשב נייד Dell Latitude 5410 i5-10610U 512GB מחודש",
+      "cpu": "Core i5 (10th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "price_ils": 1999,
+      "deal_price_ils": 1999,
+      "deal_label": "1,999 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "2x SODIMM Slots (up to 64GB)",
+      "upgradability_score": 9.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=213501",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://www.p1000.co.il/media/products/213501.jpg",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.47,
+      "battery_wh": 68,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "listing_explicit",
+      "weight_source": "listing_explicit",
+      "battery_source": "listing_explicit",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "P1000",
+      "title": "מחשב נייד DELL LATITUDE i5 256SSD E5550 מחודש",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "מחשב נייד DELL LATITUDE i5 256SSD E5550 מחודש",
+      "cpu": "Core i5 (8th Gen)",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "price_ils": 999,
+      "deal_price_ils": 999,
+      "deal_label": "999 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=216685",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://www.p1000.co.il/media/products/216685.jpg",
+      "screen_size_in": 15.6,
+      "weight_kg": 1.8,
+      "battery_wh": 54,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "listing_explicit",
+      "weight_source": "fallback_estimate",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "P1000",
+      "title": "מחשב נייד \"14 256GB דגם Lenovo T490 מחודש",
+      "brand": "Lenovo",
+      "series": "Business Series",
+      "model": "מחשב נייד \"14 256GB דגם Lenovo T490 מחודש",
+      "cpu": "Core i5 (8th Gen)",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "price_ils": 1499,
+      "deal_price_ils": 1499,
+      "deal_label": "1,499 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=212338",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://www.p1000.co.il/media/products/212338.jpg",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.57,
+      "battery_wh": 46,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "listing_explicit",
+      "weight_source": "listing_explicit",
+      "battery_source": "listing_explicit",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "P1000",
+      "title": "מחשב נייד Lenovo ThinkPad T14S 256GB מחודש",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "מחשב נייד Lenovo ThinkPad T14S 256GB מחודש",
+      "cpu": "Core i7 (10th Gen)",
       "ram_gb": 16,
       "storage_gb": 256,
-      "price_ils": 2090,
-      "deal_price_ils": 2090,
-      "deal_label": "2,090 ₪",
+      "price_ils": 2390,
+      "deal_price_ils": 2390,
+      "deal_label": "2,390 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "Soldered (Fixed)",
       "upgradability_score": 5.0,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=196090",
+      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=1529100",
       "gpu": "Integrated",
       "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://www.p1000.co.il/media/products/1529100.jpg",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.48,
+      "battery_wh": 57,
+      "ram_gen": "LPDDR4x",
+      "ram_source": "chassis_decoder",
+      "screen_source": "chassis_decoder",
+      "weight_source": "listing_explicit",
+      "battery_source": "chassis_decoder",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "P1000",
+      "title": "מחשב נייד DELL Latitude E7450 i5-6200U 256GB מחודש",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "מחשב נייד DELL Latitude E7450 i5-6200U 256GB מחודש",
+      "cpu": "Core i5 (6th Gen)",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "price_ils": 1299,
+      "deal_price_ils": 1299,
+      "deal_label": "1,299 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=211009",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://www.p1000.co.il/media/products/211009.jpg",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.5,
+      "battery_wh": 55,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "fallback_estimate",
+      "weight_source": "fallback_estimate",
+      "battery_source": "listing_explicit",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "P1000",
+      "title": "מחשב נייד DELL LATITUDE 7000 i5-GEN8 256GB מחודש",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "מחשב נייד DELL LATITUDE 7000 i5-GEN8 256GB מחודש",
+      "cpu": "Core i5 (8th Gen)",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "price_ils": 1399,
+      "deal_price_ils": 1399,
+      "deal_label": "1,399 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=211308",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://www.p1000.co.il/media/products/211308.jpg",
+      "screen_size_in": 12.5,
+      "weight_kg": 1.19,
+      "battery_wh": 60,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "listing_explicit",
+      "weight_source": "listing_explicit",
+      "battery_source": "listing_explicit",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "P1000",
+      "title": "מחשב נייד \"14 256GB דגם Lenovo Thinkpad L470 מחודש",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "מחשב נייד \"14 256GB דגם Lenovo Thinkpad L470 מחודש",
+      "cpu": "Core i5 (7th Gen)",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "price_ils": 999,
+      "deal_price_ils": 999,
+      "deal_label": "999 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=422834",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://www.p1000.co.il/media/products/422834.jpg",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.87,
+      "battery_wh": 54,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "listing_explicit",
+      "weight_source": "listing_explicit",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "P1000",
+      "title": "מחשב נייד מסך מגע 2IN1 DELL Latitude 7420 i5 מחודש",
+      "brand": "Dell",
+      "series": "Latitude",
+      "model": "מחשב נייד מסך מגע 2IN1 DELL Latitude 7420 i5 מחודש",
+      "cpu": "Core i5 (11th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 256,
+      "price_ils": 1999,
+      "deal_price_ils": 1999,
+      "deal_label": "1,999 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Soldered (Fixed)",
+      "upgradability_score": 5.0,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=216717",
+      "gpu": "Integrated",
+      "is_touch": true,
       "is_2in1": true,
-      "image_url": "https://www.p1000.co.il/media/products/196090.jpg",
+      "image_url": "https://www.p1000.co.il/media/products/216717.jpg",
       "screen_size_in": 14.0,
       "weight_kg": 1.18,
       "battery_wh": 63,
@@ -4459,7 +4984,42 @@
       "confidence_level": "warning",
       "weight_warning": "Seller states 1.18kg (likely clamshell typo; 14\" 2-in-1 chassis floor is ~1.36kg)",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "P1000",
+      "title": "מחשב נייד Dell E6420 I5 2 GEN 128GB SSD מחודש",
+      "brand": "Dell",
+      "series": "Business Series",
+      "model": "מחשב נייד Dell E6420 I5 2 GEN 128GB SSD מחודש",
+      "cpu": "Core i5 (2nd Gen)",
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "price_ils": 999,
+      "deal_price_ils": 999,
+      "deal_label": "999 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.p1000.co.il/sales/saledetails.aspx?productid=223789",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://www.p1000.co.il/media/products/223789.jpg",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.5,
+      "battery_wh": 50,
+      "ram_gen": "DDR3L",
+      "ram_source": "chassis_decoder",
+      "screen_source": "fallback_estimate",
+      "weight_source": "fallback_estimate",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
     }
   ],
   "lastprice": [
@@ -4743,14 +5303,14 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
-      "title": "מחשב נייד \"ThinkPad X1 Carbon G6 Core i5-8350U 16GB 256GB NVMe 11 PRO 14 לנובו",
+      "title": "מחשב נייד מחודש \"ThinkPad X1 Carbon G6 Core i5-8350U 16GB 256GB NVMe 11 PRO 14 לנובו",
       "brand": "Lenovo",
       "series": "ThinkPad",
-      "model": "מחשב נייד \"ThinkPad X1 Carbon G6 Core i5-8350U 16GB 256GB NVMe 11 PRO 14 לנובו",
+      "model": "מחשב נייד מחודש \"ThinkPad X1 Carbon G6 Core i5-8350U 16GB 256GB NVMe 11 PRO 14 לנובו",
       "cpu": "Core i5 (9th Gen)",
       "ram_gb": 16,
       "storage_gb": 256,
@@ -4762,7 +5322,7 @@
       "upgradability_score": 5.0,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.volt.co.il/items/2684716-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-ThinkPad-X1-Carbon-G6-Core-i5-8350U-16GB-256GB-NVMe-11-PRO-14-%D7%9C%D7%A0%D7%95%D7%91%D7%95",
+      "url": "https://www.volt.co.il/items/2684716-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-ThinkPad-X1-Carbon-G6-Core-i5-8350U-16GB-256GB-NVMe-11-PRO-14-%D7%9C%D7%A0%D7%95%D7%91%D7%95",
       "gpu": "Integrated",
       "is_touch": false,
       "is_2in1": false,
@@ -4778,14 +5338,14 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
-      "title": "מחשב \"ThinkPad X1 Carbon G8 Core i7-10610U 16GB 512GB SSD 10 PRO 14 לנובו",
+      "title": "מחשב מחודש \"ThinkPad X1 Carbon G8 Core i7-10610U 16GB 512GB SSD 10 PRO 14 לנובו",
       "brand": "Lenovo",
       "series": "ThinkPad",
-      "model": "מחשב \"ThinkPad X1 Carbon G8 Core i7-10610U 16GB 512GB SSD 10 PRO 14 לנובו",
+      "model": "מחשב מחודש \"ThinkPad X1 Carbon G8 Core i7-10610U 16GB 512GB SSD 10 PRO 14 לנובו",
       "cpu": "Core i7 (11th Gen)",
       "ram_gb": 16,
       "storage_gb": 512,
@@ -4797,7 +5357,7 @@
       "upgradability_score": 5.0,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.volt.co.il/items/3857807-%D7%9E%D7%97%D7%A9%D7%91-ThinkPad-X1-Carbon-G8-Core-i7-10610U-16GB-512GB-SSD-10-PRO-14-%D7%9C%D7%A0%D7%95%D7%91%D7%95",
+      "url": "https://www.volt.co.il/items/3857807-%D7%9E%D7%97%D7%A9%D7%91-%D7%9E%D7%97%D7%95%D7%93%D7%A9-ThinkPad-X1-Carbon-G8-Core-i7-10610U-16GB-512GB-SSD-10-PRO-14-%D7%9C%D7%A0%D7%95%D7%91%D7%95",
       "gpu": "Integrated",
       "is_touch": false,
       "is_2in1": false,
@@ -4813,26 +5373,26 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
-      "title": "נייד אולטרבוק מסך 14\" ThinkPad T480s Core i5-8250U 16GB 512GB SSD Windows 10 PRO  לנובו",
+      "title": "מחשב נייד מחודש Lenovo ThinkPad T480s מסך 14 אינץ' מעבד Intel Core i7-8650U זכרון 16GB דיסק SSD 512GB NVMe Windows 10 Pro לנובו",
       "brand": "Lenovo",
       "series": "ThinkPad",
-      "model": "נייד אולטרבוק מסך 14\" ThinkPad T480s Core i5-8250U 16GB 512GB SSD Windows 10 PRO  לנובו",
-      "cpu": "Core i5 (8th Gen)",
+      "model": "מחשב נייד מחודש Lenovo ThinkPad T480s מסך 14 אינץ' מעבד Intel Core i7-8650U זכרון 16GB דיסק SSD 512GB NVMe Windows 10 Pro לנובו",
+      "cpu": "Core i7 (8th Gen)",
       "ram_gb": 16,
       "storage_gb": 512,
-      "price_ils": 1950,
-      "deal_price_ils": 1950,
-      "deal_label": "1,950 ₪",
+      "price_ils": 1975,
+      "deal_price_ils": 1975,
+      "deal_label": "1,975 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "1x Soldered + 1x SODIMM Slot (max 48GB)",
       "upgradability_score": 7.5,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.volt.co.il/items/2962959-%D7%A0%D7%99%D7%99%D7%93-%D7%90%D7%95%D7%9C%D7%98%D7%A8%D7%91%D7%95%D7%A7-%D7%9E%D7%A1%D7%9A-14-ThinkPad-T480s-Core-i5-8250U-16GB-512GB-SSD-Windows-10-PRO-%D7%9C%D7%A0%D7%95%D7%91%D7%95",
+      "url": "https://www.volt.co.il/items/2962959-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Lenovo-ThinkPad-T480s-%D7%9E%D7%A1%D7%9A-14-%D7%90%D7%99%D7%A0%D7%A5-%D7%9E%D7%A2%D7%91%D7%93-Intel-Core-i7-8650U-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-16GB-%D7%93%D7%99%D7%A1%D7%A7-SSD-512GB-NVMe-Windows-10-Pro-%D7%9C%D7%A0%D7%95%D7%91%D7%95",
       "gpu": "Integrated",
       "is_touch": false,
       "is_2in1": false,
@@ -4848,7 +5408,77 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Volt",
+      "title": "מחשב נייד מחודש Lenovo ThinkPad T490 מסך 14 אינץ' מעבד Intel Core i5-8365U זכרון 16GB דיסק SSD 256GB NVMe Windows 11 Pro לנובו",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "מחשב נייד מחודש Lenovo ThinkPad T490 מסך 14 אינץ' מעבד Intel Core i5-8365U זכרון 16GB דיסק SSD 256GB NVMe Windows 11 Pro לנובו",
+      "cpu": "Core i5 (8th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 256,
+      "price_ils": 1555,
+      "deal_price_ils": 1555,
+      "deal_label": "1,555 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.volt.co.il/items/3184998-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Lenovo-ThinkPad-T490-%D7%9E%D7%A1%D7%9A-14-%D7%90%D7%99%D7%A0%D7%A5-%D7%9E%D7%A2%D7%91%D7%93-Intel-Core-i5-8365U-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-16GB-%D7%93%D7%99%D7%A1%D7%A7-SSD-256GB-NVMe-Windows-11-Pro-%D7%9C%D7%A0%D7%95%D7%91%D7%95",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/5481419/show/4bd86f47917f81e38e72e8d5ef994c52.jpg",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.55,
+      "battery_wh": 51,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "listing_explicit",
+      "weight_source": "chassis_decoder",
+      "battery_source": "chassis_decoder",
+      "confidence_level": "verified",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Volt",
+      "title": "מחשב נייד מחודש Lenovo ThinkPad T480 מסך 14 אינץ' מעבד Intel Core i7-8650U זכרון 16GB דיסק SSD 256GB NVMe Windows 10 Pro לנובו",
+      "brand": "Lenovo",
+      "series": "ThinkPad",
+      "model": "מחשב נייד מחודש Lenovo ThinkPad T480 מסך 14 אינץ' מעבד Intel Core i7-8650U זכרון 16GB דיסק SSD 256GB NVMe Windows 10 Pro לנובו",
+      "cpu": "Core i7 (8th Gen)",
+      "ram_gb": 16,
+      "storage_gb": 256,
+      "price_ils": 1670,
+      "deal_price_ils": 1670,
+      "deal_label": "1,670 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.volt.co.il/items/2787514-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Lenovo-ThinkPad-T480-%D7%9E%D7%A1%D7%9A-14-%D7%90%D7%99%D7%A0%D7%A5-%D7%9E%D7%A2%D7%91%D7%93-Intel-Core-i7-8650U-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-16GB-%D7%93%D7%99%D7%A1%D7%A7-SSD-256GB-NVMe-Windows-10-Pro-%D7%9C%D7%A0%D7%95%D7%91%D7%95",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/5044216/show/052761038a181e9067566700ada25914.jpg",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.5,
+      "battery_wh": 50,
+      "ram_gen": "DDR4",
+      "ram_source": "chassis_decoder",
+      "screen_source": "listing_explicit",
+      "weight_source": "fallback_estimate",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -4859,9 +5489,9 @@
       "cpu": "Core i7 (10th Gen)",
       "ram_gb": 16,
       "storage_gb": 512,
-      "price_ils": 2995,
-      "deal_price_ils": 2995,
-      "deal_label": "2,995 ₪",
+      "price_ils": 2380,
+      "deal_price_ils": 2380,
+      "deal_label": "2,380 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "Soldered (Fixed)",
       "upgradability_score": 5.0,
@@ -4883,7 +5513,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -4918,14 +5548,14 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
-      "title": "נייד UltraBook DELL Latitude E7270 מסך 12.5 אינצ', מעבד I7, זכרון 8GB, דיסק 256GB SSD דל",
+      "title": "נייד מחודש UltraBook DELL Latitude E7270 מסך 12.5 אינצ', מעבד I7, זכרון 8GB, דיסק 256GB SSD דל",
       "brand": "Dell",
       "series": "Latitude",
-      "model": "נייד UltraBook DELL Latitude E7270 מסך 12.5 אינצ', מעבד I7, זכרון 8GB, דיסק 256GB SSD דל",
+      "model": "נייד מחודש UltraBook DELL Latitude E7270 מסך 12.5 אינצ', מעבד I7, זכרון 8GB, דיסק 256GB SSD דל",
       "cpu": "Core i7 (6th Gen)",
       "ram_gb": 8,
       "storage_gb": 256,
@@ -4937,7 +5567,7 @@
       "upgradability_score": 7.5,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.volt.co.il/items/1987586-%D7%A0%D7%99%D7%99%D7%93-UltraBook-DELL-Latitude-E7270-%D7%9E%D7%A1%D7%9A-12-5-%D7%90%D7%99%D7%A0%D7%A6-%D7%9E%D7%A2%D7%91%D7%93-I7-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-8GB-%D7%93%D7%99%D7%A1%D7%A7-256GB-SSD-%D7%93%D7%9C",
+      "url": "https://www.volt.co.il/items/1987586-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-UltraBook-DELL-Latitude-E7270-%D7%9E%D7%A1%D7%9A-12-5-%D7%90%D7%99%D7%A0%D7%A6-%D7%9E%D7%A2%D7%91%D7%93-I7-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-8GB-%D7%93%D7%99%D7%A1%D7%A7-256GB-SSD-%D7%93%D7%9C",
       "gpu": "Integrated",
       "is_touch": false,
       "is_2in1": false,
@@ -4953,14 +5583,14 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
-      "title": "מחשב נייד 2 ב-1 Panasonic Let's note CF-XZ6 מסך 12\" QHD מגע מעבד Intel Core i5 זכרון 8GB דיסק SSD 256GB פנסוניק",
+      "title": "מחשב נייד מחודש 2 ב-1 Panasonic Let's note CF-XZ6 מסך 12\" QHD מגע מעבד Intel Core i5 זכרון 8GB דיסק SSD 256GB פנסוניק",
       "brand": "Business Laptop",
       "series": "Business Series",
-      "model": "מחשב נייד 2 ב-1 Panasonic Let's note CF-XZ6 מסך 12\" QHD מגע מעבד Intel Core i5 זכרון 8GB דיסק SSD 256GB פנסוניק",
+      "model": "מחשב נייד מחודש 2 ב-1 Panasonic Let's note CF-XZ6 מסך 12\" QHD מגע מעבד Intel Core i5 זכרון 8GB דיסק SSD 256GB פנסוניק",
       "cpu": "Core i5 (7th Gen)",
       "ram_gb": 8,
       "storage_gb": 256,
@@ -4988,29 +5618,29 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
-      "title": "מחשב נייד HP EliteBook 830 G7 מעבד i7-10610U מסך 13.3 אינצ' זכרון 32 ג'יגה דיסק 512GB NVMe",
+      "title": "מחשב נייד מחודש HP EliteBook 830 G7 מסך 13.3 אינץ' מעבד Intel Core i7-10610U זכרון 32GB דיסק SSD 512GB NVMe Windows 11 Pro",
       "brand": "HP",
       "series": "EliteBook",
-      "model": "מחשב נייד HP EliteBook 830 G7 מעבד i7-10610U מסך 13.3 אינצ' זכרון 32 ג'יגה דיסק 512GB NVMe",
+      "model": "מחשב נייד מחודש HP EliteBook 830 G7 מסך 13.3 אינץ' מעבד Intel Core i7-10610U זכרון 32GB דיסק SSD 512GB NVMe Windows 11 Pro",
       "cpu": "Core i7 (10th Gen)",
       "ram_gb": 32,
       "storage_gb": 512,
-      "price_ils": 2850,
-      "deal_price_ils": 2850,
-      "deal_label": "2,850 ₪",
+      "price_ils": 2730,
+      "deal_price_ils": 2730,
+      "deal_label": "2,730 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "Modular / Semi-Modular",
       "upgradability_score": 7.5,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.volt.co.il/items/2968193-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-HP-EliteBook-830-G7-%D7%9E%D7%A2%D7%91%D7%93-i7-10610U-%D7%9E%D7%A1%D7%9A-13-3-%D7%90%D7%99%D7%A0%D7%A6-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-32-%D7%92-%D7%99%D7%92%D7%94-%D7%93%D7%99%D7%A1%D7%A7-512GB-NVMe-",
+      "url": "https://www.volt.co.il/items/2968193-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-HP-EliteBook-830-G7-%D7%9E%D7%A1%D7%9A-13-3-%D7%90%D7%99%D7%A0%D7%A5-%D7%9E%D7%A2%D7%91%D7%93-Intel-Core-i7-10610U-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-32GB-%D7%93%D7%99%D7%A1%D7%A7-SSD-512GB-NVMe-Windows-11-Pro",
       "gpu": "Integrated",
-      "is_touch": true,
-      "is_2in1": true,
+      "is_touch": false,
+      "is_2in1": false,
       "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/16577100/show/4fadb472ddda3582f3154eb4c134749d.jpg",
       "screen_size_in": 13.3,
       "weight_kg": 1.35,
@@ -5023,7 +5653,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5058,77 +5688,42 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
-      "title": "נייד HP Spectre X360 G7 i7-10310U 512GB NVMe 16GB RAM Windows 11 Pro מסך מגע מתהפך 14 אינצ'",
+      "title": "מחשב נייד מחודש HP EliteBook 840 G7 מסך 14 אינץ' מעבד Intel Core i5-10310U זכרון 16GB דיסק SSD 256GB NVMe Windows 11 Pro",
       "brand": "HP",
-      "series": "MacBook",
-      "model": "נייד HP Spectre X360 G7 i7-10310U 512GB NVMe 16GB RAM Windows 11 Pro מסך מגע מתהפך 14 אינצ'",
-      "cpu": "Core i7 (10th Gen)",
+      "series": "EliteBook",
+      "model": "מחשב נייד מחודש HP EliteBook 840 G7 מסך 14 אינץ' מעבד Intel Core i5-10310U זכרון 16GB דיסק SSD 256GB NVMe Windows 11 Pro",
+      "cpu": "Core i5 (10th Gen)",
       "ram_gb": 16,
-      "storage_gb": 512,
-      "price_ils": 3150,
-      "deal_price_ils": 3150,
-      "deal_label": "3,150 ₪",
-      "storage_type": "🔒 Soldered BGA NVMe / Unified",
-      "ram_type": "Soldered (Non-upgradeable)",
-      "upgradability_score": 1.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.volt.co.il/items/1644686-%D7%A0%D7%99%D7%99%D7%93-HP-Spectre-X360-G7-i7-10310U-512GB-NVMe-16GB-RAM-Windows-11-Pro-%D7%9E%D7%A1%D7%9A-%D7%9E%D7%92%D7%A2-%D7%9E%D7%AA%D7%94%D7%A4%D7%9A-14-%D7%90%D7%99%D7%A0%D7%A6-",
-      "gpu": "Integrated",
-      "is_touch": true,
-      "is_2in1": true,
-      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/16576760/show/c4ffed6a69142b72ee1718c856f4e2dd.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.5,
-      "battery_wh": 50,
-      "ram_gen": "LPDDR4x",
-      "ram_source": "chassis_decoder",
-      "screen_source": "fallback_estimate",
-      "weight_source": "fallback_estimate",
-      "battery_source": "fallback_estimate",
-      "confidence_level": "estimated",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "Volt",
-      "title": "נייד 14 אינצ' DELL Latitude E7490 מעבד i7-8350U זכרון 16GB דיסק 512GB NVMe חלונות 11 פרו דל",
-      "brand": "Dell",
-      "series": "Latitude",
-      "model": "נייד 14 אינצ' DELL Latitude E7490 מעבד i7-8350U זכרון 16GB דיסק 512GB NVMe חלונות 11 פרו דל",
-      "cpu": "Core i7 (8th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 2000,
-      "price_ils": 1950,
-      "deal_price_ils": 1950,
-      "deal_label": "1,950 ₪",
+      "storage_gb": 256,
+      "price_ils": 1555,
+      "deal_price_ils": 1555,
+      "deal_label": "1,555 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Modular / Semi-Modular",
-      "upgradability_score": 7.5,
+      "ram_type": "2x SODIMM Slots (up to 64GB)",
+      "upgradability_score": 9.0,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.volt.co.il/items/2967183-%D7%A0%D7%99%D7%99%D7%93-14-%D7%90%D7%99%D7%A0%D7%A6-DELL-Latitude-E7490-%D7%9E%D7%A2%D7%91%D7%93-i7-8350U-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-16GB-%D7%93%D7%99%D7%A1%D7%A7-512GB-NVMe-%D7%97%D7%9C%D7%95%D7%A0%D7%95%D7%AA-11-%D7%A4%D7%A8%D7%95-%D7%93%D7%9C",
+      "url": "https://www.volt.co.il/items/1465499-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-HP-EliteBook-840-G7-%D7%9E%D7%A1%D7%9A-14-%D7%90%D7%99%D7%A0%D7%A5-%D7%9E%D7%A2%D7%91%D7%93-Intel-Core-i5-10310U-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-16GB-%D7%93%D7%99%D7%A1%D7%A7-SSD-256GB-NVMe-Windows-11-Pro",
       "gpu": "Integrated",
       "is_touch": false,
       "is_2in1": false,
-      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/16577251/show/19982beca9b9129be291b76011e131ab.jpg",
+      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/19848124/show/08aac8ab6b54eb1d55a912e158449b62.jpg",
       "screen_size_in": 14.0,
-      "weight_kg": 1.5,
+      "weight_kg": 1.38,
       "battery_wh": 50,
       "ram_gen": "DDR4",
       "ram_source": "chassis_decoder",
-      "screen_source": "fallback_estimate",
-      "weight_source": "fallback_estimate",
+      "screen_source": "listing_explicit",
+      "weight_source": "chassis_decoder",
       "battery_source": "fallback_estimate",
-      "confidence_level": "estimated",
+      "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5163,7 +5758,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5174,9 +5769,9 @@
       "cpu": "Core i7 (10th Gen)",
       "ram_gb": 16,
       "storage_gb": 512,
-      "price_ils": 2640,
-      "deal_price_ils": 2640,
-      "deal_label": "2,640 ₪",
+      "price_ils": 2645,
+      "deal_price_ils": 2645,
+      "deal_label": "2,645 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "Soldered (Fixed)",
       "upgradability_score": 5.0,
@@ -5198,7 +5793,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5233,7 +5828,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5268,7 +5863,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5279,9 +5874,9 @@
       "cpu": "Core i7 (12th Gen)",
       "ram_gb": 32,
       "storage_gb": 512,
-      "price_ils": 5265,
-      "deal_price_ils": 5265,
-      "deal_label": "5,265 ₪",
+      "price_ils": 5270,
+      "deal_price_ils": 5270,
+      "deal_label": "5,270 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "Modular / Semi-Modular",
       "upgradability_score": 7.5,
@@ -5303,7 +5898,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5338,7 +5933,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5349,9 +5944,9 @@
       "cpu": "Core i7 (13th Gen)",
       "ram_gb": 16,
       "storage_gb": 1000,
-      "price_ils": 3465,
-      "deal_price_ils": 3465,
-      "deal_label": "3,465 ₪",
+      "price_ils": 3470,
+      "deal_price_ils": 3470,
+      "deal_label": "3,470 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "Modular / Semi-Modular",
       "upgradability_score": 7.5,
@@ -5373,7 +5968,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5408,7 +6003,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5419,9 +6014,9 @@
       "cpu": "Intel Core Ultra 5",
       "ram_gb": 16,
       "storage_gb": 512,
-      "price_ils": 4350,
-      "deal_price_ils": 4350,
-      "deal_label": "4,350 ₪",
+      "price_ils": 4355,
+      "deal_price_ils": 4355,
+      "deal_label": "4,355 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "Modular / Semi-Modular",
       "upgradability_score": 7.5,
@@ -5443,7 +6038,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5478,7 +6073,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5489,9 +6084,9 @@
       "cpu": "Core i7 (12th Gen)",
       "ram_gb": 16,
       "storage_gb": 512,
-      "price_ils": 3525,
-      "deal_price_ils": 3525,
-      "deal_label": "3,525 ₪",
+      "price_ils": 3530,
+      "deal_price_ils": 3530,
+      "deal_label": "3,530 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "Soldered (Fixed)",
       "upgradability_score": 5.0,
@@ -5513,7 +6108,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5548,15 +6143,15 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
-      "title": "מחשב נייד מחודש Lenovo ThinkPad T14 מסך 14 אינץ' מעבד Intel Core i5-11310U זכרון 16GB דיסק SSD 512GB לנובו",
+      "title": "מחשב נייד מחודש Lenovo ThinkPad T14 מסך 14 אינץ' מעבד Intel Core i5-1135G7 זכרון 16GB דיסק SSD 512GB לנובו",
       "brand": "Lenovo",
       "series": "ThinkPad",
-      "model": "מחשב נייד מחודש Lenovo ThinkPad T14 מסך 14 אינץ' מעבד Intel Core i5-11310U זכרון 16GB דיסק SSD 512GB לנובו",
-      "cpu": "Core i5 (13th Gen)",
+      "model": "מחשב נייד מחודש Lenovo ThinkPad T14 מסך 14 אינץ' מעבד Intel Core i5-1135G7 זכרון 16GB דיסק SSD 512GB לנובו",
+      "cpu": "Core i5 (11th Gen)",
       "ram_gb": 16,
       "storage_gb": 512,
       "price_ils": 2155,
@@ -5567,7 +6162,7 @@
       "upgradability_score": 7.5,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.volt.co.il/items/9887205-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Lenovo-ThinkPad-T14-%D7%9E%D7%A1%D7%9A-14-%D7%90%D7%99%D7%A0%D7%A5-%D7%9E%D7%A2%D7%91%D7%93-Intel-Core-i5-11310U-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-16GB-%D7%93%D7%99%D7%A1%D7%A7-SSD-512GB-%D7%9C%D7%A0%D7%95%D7%91%D7%95",
+      "url": "https://www.volt.co.il/items/9887205-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Lenovo-ThinkPad-T14-%D7%9E%D7%A1%D7%9A-14-%D7%90%D7%99%D7%A0%D7%A5-%D7%9E%D7%A2%D7%91%D7%93-Intel-Core-i5-1135G7-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-16GB-%D7%93%D7%99%D7%A1%D7%A7-SSD-512GB-%D7%9C%D7%A0%D7%95%D7%91%D7%95",
       "gpu": "Integrated",
       "is_touch": false,
       "is_2in1": false,
@@ -5575,7 +6170,7 @@
       "screen_size_in": 14.0,
       "weight_kg": 1.55,
       "battery_wh": 51,
-      "ram_gen": "DDR5",
+      "ram_gen": "DDR4",
       "ram_source": "chassis_decoder",
       "screen_source": "listing_explicit",
       "weight_source": "chassis_decoder",
@@ -5583,7 +6178,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5618,7 +6213,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5629,9 +6224,9 @@
       "cpu": "Core i7 (13th Gen)",
       "ram_gb": 32,
       "storage_gb": 512,
-      "price_ils": 4570,
-      "deal_price_ils": 4570,
-      "deal_label": "4,570 ₪",
+      "price_ils": 4575,
+      "deal_price_ils": 4575,
+      "deal_label": "4,575 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "Modular / Semi-Modular",
       "upgradability_score": 7.5,
@@ -5653,7 +6248,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5688,7 +6283,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5723,7 +6318,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5758,26 +6353,26 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
-      "title": "מחשב נייד מחודש Dell Latitude 5590 מסך 15.6 אינץ' מעבד Intel Core i5-8350U זכרון 16GB דיסק SSD 256GB Windows 11 Pro דל",
+      "title": "מחשב נייד מחודש Dell Latitude 5590 מסך 15.6 אינץ' מעבד Intel Core i5-8250U זכרון 16GB דיסק SSD 256GB NVMe Windows 11 Pro דל",
       "brand": "Dell",
       "series": "Latitude",
-      "model": "מחשב נייד מחודש Dell Latitude 5590 מסך 15.6 אינץ' מעבד Intel Core i5-8350U זכרון 16GB דיסק SSD 256GB Windows 11 Pro דל",
+      "model": "מחשב נייד מחודש Dell Latitude 5590 מסך 15.6 אינץ' מעבד Intel Core i5-8250U זכרון 16GB דיסק SSD 256GB NVMe Windows 11 Pro דל",
       "cpu": "Core i5 (8th Gen)",
       "ram_gb": 16,
       "storage_gb": 256,
-      "price_ils": 1625,
-      "deal_price_ils": 1625,
-      "deal_label": "1,625 ₪",
+      "price_ils": 1960,
+      "deal_price_ils": 1960,
+      "deal_label": "1,960 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "Modular / Semi-Modular",
       "upgradability_score": 7.5,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.volt.co.il/items/9887211-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Dell-Latitude-5590-%D7%9E%D7%A1%D7%9A-15-6-%D7%90%D7%99%D7%A0%D7%A5-%D7%9E%D7%A2%D7%91%D7%93-Intel-Core-i5-8350U-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-16GB-%D7%93%D7%99%D7%A1%D7%A7-SSD-256GB-Windows-11-Pro-%D7%93%D7%9C",
+      "url": "https://www.volt.co.il/items/9887211-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Dell-Latitude-5590-%D7%9E%D7%A1%D7%9A-15-6-%D7%90%D7%99%D7%A0%D7%A5-%D7%9E%D7%A2%D7%91%D7%93-Intel-Core-i5-8250U-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-16GB-%D7%93%D7%99%D7%A1%D7%A7-SSD-256GB-NVMe-Windows-11-Pro-%D7%93%D7%9C",
       "gpu": "Integrated",
       "is_touch": false,
       "is_2in1": false,
@@ -5793,42 +6388,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "Volt",
-      "title": "מחשב נייד מחודש Dell Latitude 5520 מסך 15.6 אינץ' מעבד Intel Core i7-1185G7 זכרון 16GB דיסק SSD 512GB דל",
-      "brand": "Dell",
-      "series": "Latitude",
-      "model": "מחשב נייד מחודש Dell Latitude 5520 מסך 15.6 אינץ' מעבד Intel Core i7-1185G7 זכרון 16GB דיסק SSD 512GB דל",
-      "cpu": "Core i7 (11th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 512,
-      "price_ils": 2795,
-      "deal_price_ils": 2795,
-      "deal_label": "2,795 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Modular / Semi-Modular",
-      "upgradability_score": 7.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.volt.co.il/items/9887212-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Dell-Latitude-5520-%D7%9E%D7%A1%D7%9A-15-6-%D7%90%D7%99%D7%A0%D7%A5-%D7%9E%D7%A2%D7%91%D7%93-Intel-Core-i7-1185G7-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-16GB-%D7%93%D7%99%D7%A1%D7%A7-SSD-512GB-%D7%93%D7%9C",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/33526617/show/923b982a22df3f3fc87bc22c06d42d86.jpg",
-      "screen_size_in": 15.6,
-      "weight_kg": 1.75,
-      "battery_wh": 63,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "chassis_decoder",
-      "battery_source": "chassis_decoder",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5863,7 +6423,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5898,7 +6458,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5909,9 +6469,9 @@
       "cpu": "Core i5 (8th Gen)",
       "ram_gb": 16,
       "storage_gb": 512,
-      "price_ils": 1905,
-      "deal_price_ils": 1905,
-      "deal_label": "1,905 ₪",
+      "price_ils": 2940,
+      "deal_price_ils": 2940,
+      "deal_label": "2,940 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "1x Soldered + 1x SODIMM Slot (max 48GB)",
       "upgradability_score": 7.5,
@@ -5933,7 +6493,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -5968,7 +6528,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -6003,14 +6563,14 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
-      "title": "מחשב נייד דל מיני DELL Inspiron Mini 10v כולל מצלמה מובנית ומיקרוסופט אופיס",
+      "title": "מחשב נייד מחודש דל מיני DELL Inspiron Mini 10v כולל מצלמה מובנית ומיקרוסופט אופיס",
       "brand": "Dell",
       "series": "Business Series",
-      "model": "מחשב נייד דל מיני DELL Inspiron Mini 10v כולל מצלמה מובנית ומיקרוסופט אופיס",
+      "model": "מחשב נייד מחודש דל מיני DELL Inspiron Mini 10v כולל מצלמה מובנית ומיקרוסופט אופיס",
       "cpu": "Intel Atom",
       "ram_gb": 16,
       "storage_gb": 512,
@@ -6022,7 +6582,7 @@
       "upgradability_score": 9.0,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.volt.co.il/items/455666-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%93%D7%9C-%D7%9E%D7%99%D7%A0%D7%99-DELL-Inspiron-Mini-10v-%D7%9B%D7%95%D7%9C%D7%9C-%D7%9E%D7%A6%D7%9C%D7%9E%D7%94-%D7%9E%D7%95%D7%91%D7%A0%D7%99%D7%AA-%D7%95%D7%9E%D7%99%D7%A7%D7%A8%D7%95%D7%A1%D7%95%D7%A4%D7%98-%D7%90%D7%95%D7%A4%D7%99%D7%A1-",
+      "url": "https://www.volt.co.il/items/455666-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-%D7%93%D7%9C-%D7%9E%D7%99%D7%A0%D7%99-DELL-Inspiron-Mini-10v-%D7%9B%D7%95%D7%9C%D7%9C-%D7%9E%D7%A6%D7%9C%D7%9E%D7%94-%D7%9E%D7%95%D7%91%D7%A0%D7%99%D7%AA-%D7%95%D7%9E%D7%99%D7%A7%D7%A8%D7%95%D7%A1%D7%95%D7%A4%D7%98-%D7%90%D7%95%D7%A4%D7%99%D7%A1-",
       "gpu": "Integrated",
       "is_touch": false,
       "is_2in1": false,
@@ -6038,7 +6598,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -6073,7 +6633,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -6108,42 +6668,7 @@
       "confidence_level": "warning",
       "weight_warning": "Seller states 1.2kg (likely clamshell typo; 14\" 2-in-1 chassis floor is ~1.36kg)",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
-    },
-    {
-      "store": "Volt",
-      "title": "מחשב נייד מחודש HP Pavilion 16 מסך 16 אינץ' מעבד Intel Core 5 120U זכרון 16GB דיסק SSD 1TB",
-      "brand": "HP",
-      "series": "Business Series",
-      "model": "מחשב נייד מחודש HP Pavilion 16 מסך 16 אינץ' מעבד Intel Core 5 120U זכרון 16GB דיסק SSD 1TB",
-      "cpu": "Core i5",
-      "ram_gb": 16,
-      "storage_gb": 1000,
-      "price_ils": 3070,
-      "deal_price_ils": 3070,
-      "deal_label": "3,070 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Modular / Semi-Modular",
-      "upgradability_score": 7.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.volt.co.il/items/9887221-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-HP-Pavilion-16-%D7%9E%D7%A1%D7%9A-16-%D7%90%D7%99%D7%A0%D7%A5-%D7%9E%D7%A2%D7%91%D7%93-Intel-Core-5-120U-%D7%96%D7%9B%D7%A8%D7%95%D7%9F-16GB-%D7%93%D7%99%D7%A1%D7%A7-SSD-1TB",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://d3m9l0v76dty0.cloudfront.net/system/photos/33525999/show/a0d3cf86887db2fffa182994020d201d.jpg",
-      "screen_size_in": 16.0,
-      "weight_kg": 2.4,
-      "battery_wh": 83,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "fallback_estimate",
-      "battery_source": "fallback_estimate",
-      "confidence_level": "estimated",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
@@ -6154,9 +6679,9 @@
       "cpu": "Core i7 (13th Gen)",
       "ram_gb": 16,
       "storage_gb": 1000,
-      "price_ils": 5750,
-      "deal_price_ils": 5750,
-      "deal_label": "5,750 ₪",
+      "price_ils": 5755,
+      "deal_price_ils": 5755,
+      "deal_label": "5,755 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "Modular / Semi-Modular",
       "upgradability_score": 7.5,
@@ -6178,14 +6703,14 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Volt",
-      "title": "מחשב נייד סלולארי Lenovo X60 \"12.1 C2D L2400 1.83Ghz SXGA Win 7 לנובו",
+      "title": "מחשב נייד מחודש סלולארי Lenovo X60 \"12.1 C2D T2400 1.83Ghz SXGA Win 7 לנובו",
       "brand": "Lenovo",
       "series": "Business Series",
-      "model": "מחשב נייד סלולארי Lenovo X60 \"12.1 C2D L2400 1.83Ghz SXGA Win 7 לנובו",
+      "model": "מחשב נייד מחודש סלולארי Lenovo X60 \"12.1 C2D T2400 1.83Ghz SXGA Win 7 לנובו",
       "cpu": "Intel Core 2 Duo",
       "ram_gb": 16,
       "storage_gb": 512,
@@ -6197,7 +6722,7 @@
       "upgradability_score": 7.5,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.volt.co.il/items/455675-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%A1%D7%9C%D7%95%D7%9C%D7%90%D7%A8%D7%99-Lenovo-X60-12-1-C2D-L2400-1-83Ghz-SXGA-Win-7-%D7%9C%D7%A0%D7%95%D7%91%D7%95",
+      "url": "https://www.volt.co.il/items/455675-%D7%9E%D7%97%D7%A9%D7%91-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%97%D7%95%D7%93%D7%A9-%D7%A1%D7%9C%D7%95%D7%9C%D7%90%D7%A8%D7%99-Lenovo-X60-12-1-C2D-T2400-1-83Ghz-SXGA-Win-7-%D7%9C%D7%A0%D7%95%D7%91%D7%95",
       "gpu": "Integrated",
       "is_touch": false,
       "is_2in1": false,
@@ -6213,7 +6738,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     }
   ],
   "ofekpc": [
@@ -6250,7 +6775,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Ofek PC",
@@ -6285,7 +6810,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Ofek PC",
@@ -6320,7 +6845,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Ofek PC",
@@ -6355,7 +6880,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Ofek PC",
@@ -6390,7 +6915,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Ofek PC",
@@ -6425,7 +6950,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     }
   ],
   "ktwo": [
@@ -6438,19 +6963,19 @@
       "cpu": "Core i5 (11th Gen)",
       "ram_gb": 16,
       "storage_gb": 512,
-      "price_ils": 1630,
-      "deal_price_ils": 1630,
-      "deal_label": "1,630 ₪",
+      "price_ils": 1750,
+      "deal_price_ils": 1750,
+      "deal_label": "1,750 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "2x SODIMM Slots (up to 64GB)",
       "upgradability_score": 9.0,
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://www.ktwo.co.il/product/hp-elitebook-840-g8-core-i5-gen11-16gb-256gb-ssd-14-non-touch-win10-pro-ktwo/",
+      "url": "https://www.ktwo.co.il/product/8409/",
       "gpu": "Integrated",
       "is_touch": false,
       "is_2in1": false,
-      "image_url": "https://www.ktwo.co.il/wp-content/uploads/2026/11/ktwo-HP-EB840G8-I5-16-256.png",
+      "image_url": "https://www.ktwo.co.il/wp-content/uploads/2026/11/HP-EliteBook-840-G8-.png",
       "screen_size_in": 14.0,
       "weight_kg": 1.35,
       "battery_wh": 53,
@@ -6462,7 +6987,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -6497,7 +7022,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -6532,7 +7057,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -6567,7 +7092,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -6602,7 +7127,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -6637,7 +7162,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -6672,7 +7197,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -6707,7 +7232,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -6742,7 +7267,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -6777,7 +7302,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -6812,7 +7337,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -6847,7 +7372,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -6882,7 +7407,7 @@
       "confidence_level": "warning",
       "weight_warning": "Seller states 1.1kg (likely clamshell typo; 14\" 2-in-1 chassis floor is ~1.36kg)",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -6917,42 +7442,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
-    },
-    {
-      "store": "KTWO",
-      "title": "HP ProBook x360 G8 | מחודש | Ryzen 7 5800U | 32GB RAM | 512GB SSD | מסך מגע 13.3\" FHD | 2-ב-1 360°",
-      "brand": "HP",
-      "series": "ProBook",
-      "model": "HP ProBook x360 G8 | מחודש | Ryzen 7 5800U | 32GB RAM | 512GB SSD | מסך מגע 13.3\" FHD | 2-ב-1 360°",
-      "cpu": "AMD Ryzen 7 PRO",
-      "ram_gb": 32,
-      "storage_gb": 512,
-      "price_ils": 2500,
-      "deal_price_ils": 2500,
-      "deal_label": "2,500 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Soldered (Fixed)",
-      "upgradability_score": 5.0,
-      "warranty_months": 24,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.ktwo.co.il/product/hp-probook-x360-g8/",
-      "gpu": "Integrated",
-      "is_touch": true,
-      "is_2in1": true,
-      "image_url": "https://www.ktwo.co.il/wp-content/uploads/2026/06/img_4784.jpeg",
-      "screen_size_in": 13.3,
-      "weight_kg": 1.3,
-      "battery_wh": 50,
-      "ram_gen": "LPDDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "fallback_estimate",
-      "battery_source": "fallback_estimate",
-      "confidence_level": "estimated",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -6987,7 +7477,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -7022,7 +7512,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -7057,7 +7547,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -7092,7 +7582,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -7127,7 +7617,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -7162,7 +7652,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "KTWO",
@@ -7197,7 +7687,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     }
   ],
   "superprice": [
@@ -7234,7 +7724,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7269,7 +7759,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7304,7 +7794,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7339,42 +7829,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
-    },
-    {
-      "store": "SuperPrice",
-      "title": "Lenovo ThinkPad T14s i7-10Gen 256GB SSD 32GB 14″ WIN11 Pro",
-      "brand": "Lenovo",
-      "series": "ThinkPad",
-      "model": "Lenovo ThinkPad T14s i7-10Gen 256GB SSD 32GB 14″ WIN11 Pro",
-      "cpu": "Core i7 (10th Gen)",
-      "ram_gb": 32,
-      "storage_gb": 256,
-      "price_ils": 2349,
-      "deal_price_ils": 2349,
-      "deal_label": "2,349 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Soldered (Fixed)",
-      "upgradability_score": 5.0,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://superprice.co.il/product/lenovo-thinkpad-t14s-i7-10gen-256gb-ssd-16gb-14-win11-pro/",
-      "gpu": "Integrated",
-      "is_touch": false,
-      "is_2in1": false,
-      "image_url": "https://superprice.co.il/wp-content/uploads/2026/11/lenovo-thinkpad-t14s-4296-1.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.35,
-      "battery_wh": 57,
-      "ram_gen": "LPDDR4x",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "chassis_decoder",
-      "battery_source": "chassis_decoder",
-      "confidence_level": "verified",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7409,7 +7864,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7444,7 +7899,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7479,7 +7934,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7514,7 +7969,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7549,7 +8004,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7584,7 +8039,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7619,7 +8074,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7654,7 +8109,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7689,42 +8144,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
-    },
-    {
-      "store": "SuperPrice",
-      "title": "Dell Latitude 5411 Core i5-10400H 512GB SSD 16G 14″ FHD WIN11 PRO",
-      "brand": "Dell",
-      "series": "Latitude",
-      "model": "Dell Latitude 5411 Core i5-10400H 512GB SSD 16G 14″ FHD WIN11 PRO",
-      "cpu": "Core i5 (10th Gen)",
-      "ram_gb": 16,
-      "storage_gb": 512,
-      "price_ils": 1700,
-      "deal_price_ils": 1700,
-      "deal_label": "1,700 ₪",
-      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
-      "ram_type": "Modular / Semi-Modular",
-      "upgradability_score": 7.5,
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://superprice.co.il/product/dell-latitude-5411-core-i5-10400h-512gb-ssd-16g-14-fhd-win10-pro/",
-      "gpu": "Integrated",
-      "is_touch": true,
-      "is_2in1": false,
-      "image_url": "https://superprice.co.il/wp-content/uploads/2025/12/61D4Bpq5NzL._AC_UF8941000_QL80_.jpg",
-      "screen_size_in": 14.0,
-      "weight_kg": 1.5,
-      "battery_wh": 50,
-      "ram_gen": "DDR4",
-      "ram_source": "chassis_decoder",
-      "screen_source": "listing_explicit",
-      "weight_source": "fallback_estimate",
-      "battery_source": "fallback_estimate",
-      "confidence_level": "estimated",
-      "weight_warning": "",
-      "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7759,7 +8179,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7794,7 +8214,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7829,7 +8249,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7864,7 +8284,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "SuperPrice",
@@ -7899,7 +8319,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     }
   ],
   "pcil": [
@@ -7936,7 +8356,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "PC-Online (PCIL)",
@@ -7971,7 +8391,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "PC-Online (PCIL)",
@@ -8006,7 +8426,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "PC-Online (PCIL)",
@@ -8041,7 +8461,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-13"
+      "scraped_at": "2026-12-15"
     }
   ],
   "ivory": [
@@ -8745,7 +9165,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -8780,7 +9200,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -8815,7 +9235,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -8850,7 +9270,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -8885,7 +9305,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -8920,7 +9340,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -8955,7 +9375,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -8990,7 +9410,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9025,7 +9445,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9060,7 +9480,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9095,7 +9515,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9130,7 +9550,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9165,7 +9585,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9200,7 +9620,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9235,7 +9655,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9270,7 +9690,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9305,7 +9725,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9340,7 +9760,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9375,7 +9795,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9410,7 +9830,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9445,7 +9865,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9480,7 +9900,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9515,7 +9935,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9550,7 +9970,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9585,7 +10005,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9620,7 +10040,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9655,7 +10075,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9690,7 +10110,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9725,7 +10145,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9760,7 +10180,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9795,7 +10215,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9830,7 +10250,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9865,7 +10285,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9900,7 +10320,7 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9935,7 +10355,77 @@
       "confidence_level": "estimated",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Espircom",
+      "title": "נייד דל Dell Pro 3 P314260 / 14 FHD+ / Intel® Core™ Ultra 5 322 / 16GB / 512GB NVME / FD / 3Y / LT-RD33-17322 *ללא מערכת הפעלה*",
+      "brand": "Dell",
+      "series": "Business Series",
+      "model": "נייד דל Dell Pro 3 P314260",
+      "cpu": "Intel Core Ultra 5",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "price_ils": 5870,
+      "deal_price_ils": 5870,
+      "deal_label": "5,870 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 36,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.espir.co.il/product/dell-pro-3-p314260-lt-rd33-17322",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.5,
+      "battery_wh": 50,
+      "ram_gen": "DDR5",
+      "ram_source": "chassis_decoder",
+      "screen_source": "fallback_estimate",
+      "weight_source": "fallback_estimate",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "store": "Espircom",
+      "title": "נייד דל Dell Pro 3 P314260 / 14 FHD+ / Intel® Core™ Ultra 5 322 / 16GB / 512GB NVME / WIN 11 PRO / 3Y / LT-RD33-17251",
+      "brand": "Dell",
+      "series": "Business Series",
+      "model": "נייד דל Dell Pro 3 P314260",
+      "cpu": "Intel Core Ultra 5",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "price_ils": 6690,
+      "deal_price_ils": 6690,
+      "deal_label": "6,690 ₪",
+      "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
+      "ram_type": "Modular / Semi-Modular",
+      "upgradability_score": 7.5,
+      "warranty_months": 36,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.espir.co.il/product/dell-pro-3-p314260-lt-rd33-17251",
+      "gpu": "Integrated",
+      "is_touch": false,
+      "is_2in1": false,
+      "image_url": "",
+      "screen_size_in": 14.0,
+      "weight_kg": 1.5,
+      "battery_wh": 50,
+      "ram_gen": "DDR5",
+      "ram_source": "chassis_decoder",
+      "screen_source": "fallback_estimate",
+      "weight_source": "fallback_estimate",
+      "battery_source": "fallback_estimate",
+      "confidence_level": "estimated",
+      "weight_warning": "",
+      "battery_warning": "",
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -9970,7 +10460,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -10005,7 +10495,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -10040,7 +10530,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -10075,7 +10565,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -10110,7 +10600,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -10145,7 +10635,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -10180,7 +10670,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -10215,7 +10705,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -10250,7 +10740,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -10285,7 +10775,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     },
     {
       "store": "Espircom",
@@ -10296,9 +10786,9 @@
       "cpu": "Intel Core Ultra 7",
       "ram_gb": 32,
       "storage_gb": 1000,
-      "price_ils": 9390,
-      "deal_price_ils": 9390,
-      "deal_label": "9,390 ₪",
+      "price_ils": 10930,
+      "deal_price_ils": 10930,
+      "deal_label": "10,930 ₪",
       "storage_type": "⚡ M.2 2280 PCIe NVMe (Swappable)",
       "ram_type": "Modular / Semi-Modular",
       "upgradability_score": 7.5,
@@ -10320,7 +10810,7 @@
       "confidence_level": "verified",
       "weight_warning": "",
       "battery_warning": "",
-      "scraped_at": "2026-12-12"
+      "scraped_at": "2026-12-15"
     }
   ]
 }
