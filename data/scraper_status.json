@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-16T01:59:53.558112",
+  "last_updated": "2026-12-16T17:10:53.301753",
   "laptops": {
-    "total_items": 303,
+    "total_items": 339,
     "stores": {
       "itoutlet": {
         "display_name": "IT Outlet",
@@ -33,7 +33,7 @@
         "scraped_at": "2026-10-29",
         "status": "preserved",
         "days_ago": 48,
-        "note": "Preserved stock (Anti-bot challenge or unreachable in CI)"
+        "note": "Preserved stock (catalog unreachable from this IP (every URL attempt failed))"
       },
       "cwc": {
         "display_name": "Olam HaKolnoa",
@@ -69,7 +69,7 @@
       },
       "p1000": {
         "display_name": "P1000",
-        "count": 21,
+        "count": 20,
         "scraped_at": "2026-12-16",
         "status": "fresh",
         "days_ago": 0,
@@ -85,7 +85,7 @@
       },
       "volt": {
         "display_name": "Volt",
-        "count": 38,
+        "count": 65,
         "scraped_at": "2026-12-16",
         "status": "fresh",
         "days_ago": 0,
@@ -101,7 +101,7 @@
       },
       "ktwo": {
         "display_name": "KTWO",
-        "count": 21,
+        "count": 32,
         "scraped_at": "2026-12-16",
         "status": "fresh",
         "days_ago": 0,
@@ -109,7 +109,7 @@
       },
       "superprice": {
         "display_name": "SuperPrice",
-        "count": 16,
+        "count": 15,
         "scraped_at": "2026-12-16",
         "status": "fresh",
         "days_ago": 0,
@@ -142,11 +142,19 @@
     }
   },
   "mobile": {
-    "total_items": 141,
+    "total_items": 140,
     "stores": {
       "gomobile": {
         "display_name": "GoMobile Outlet",
         "count": 10,
+        "scraped_at": "2026-12-16",
+        "status": "fresh",
+        "days_ago": 0,
+        "note": "Successfully scraped fresh catalog"
+      },
+      "dynamica": {
+        "display_name": "Dynamica Outlet",
+        "count": 35,
         "scraped_at": "2026-12-16",
         "status": "fresh",
         "days_ago": 0,
@@ -160,13 +168,21 @@
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
       },
-      "dynamica": {
-        "display_name": "Dynamica Outlet",
-        "count": 35,
+      "vmobile": {
+        "display_name": "VMobile",
+        "count": 27,
         "scraped_at": "2026-12-16",
         "status": "fresh",
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
+      },
+      "istore": {
+        "display_name": "iStore CPO",
+        "count": 5,
+        "scraped_at": "2026-10-08",
+        "status": "preserved",
+        "days_ago": 69,
+        "note": "Preserved stock (anti-bot challenge or unreachable in CI)"
       },
       "lastprice": {
         "display_name": "LastPrice",
@@ -184,25 +200,9 @@
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
       },
-      "istore": {
-        "display_name": "iStore CPO",
-        "count": 5,
-        "scraped_at": "2026-10-08",
-        "status": "preserved",
-        "days_ago": 69,
-        "note": "Preserved stock (anti-bot challenge or unreachable in CI)"
-      },
       "buymobile": {
         "display_name": "BuyMobile",
-        "count": 20,
-        "scraped_at": "2026-12-16",
-        "status": "fresh",
-        "days_ago": 0,
-        "note": "Successfully scraped fresh catalog"
-      },
-      "vmobile": {
-        "display_name": "VMobile",
-        "count": 27,
+        "count": 19,
         "scraped_at": "2026-12-16",
         "status": "fresh",
         "days_ago": 0,
