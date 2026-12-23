@@ -2,25 +2,6 @@
   "gomobile": [
     {
       "store": "GoMobile Outlet",
-      "title": "Realme 11 Pro RMX3771 256GB 8GB שחור (מחודש)",
-      "brand": "Realme",
-      "model": "Realme 11 Pro RMX3771 256GB 8GB שחור (מחודש)",
-      "device_type": "phone",
-      "ram_gb": 6,
-      "storage_gb": 256,
-      "price_ils": 707,
-      "deal_price_ils": 707,
-      "deal_label": "707 ₪",
-      "warranty_months": 3,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.gomobile.co.il/product/realme-11-pro-rmx3771-256gb-8gb-%d7%a9%d7%97%d7%95%d7%a8-%d7%9e%d7%97%d7%95%d7%93%d7%a9/",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "GoMobile Outlet",
       "title": "טלפון סלולרי Samsung Galaxy S26 S942B/DS 512GB 12GB RAM סמסונג מחודש שריטה במסך צד שמאל למטה",
       "brand": "Samsung",
       "model": "טלפון סלולרי Samsung Galaxy S26 S942B/DS 512GB 12GB RAM סמסונג מחודש שריטה במסך צד שמאל למטה",
@@ -36,7 +17,7 @@
       "screen_size_in": 5.8,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "GoMobile Outlet",
@@ -55,7 +36,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "GoMobile Outlet",
@@ -74,7 +55,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "GoMobile Outlet",
@@ -93,7 +74,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "GoMobile Outlet",
@@ -112,7 +93,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "GoMobile Outlet",
@@ -131,7 +112,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "GoMobile Outlet",
@@ -150,7 +131,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "GoMobile Outlet",
@@ -169,7 +150,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "GoMobile Outlet",
@@ -188,733 +169,26 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    }
-  ],
-  "itoutlet": [
+      "scraped_at": "2026-12-23"
+    },
     {
-      "store": "IT Outlet",
-      "title": "טאבלט מחודש Apple iPad Pro 10.5 2017 256GB",
+      "store": "GoMobile Outlet",
+      "title": "אריזה פתוחה לא מאוקטב Apple iPhone 17 Pro Max 256GB Cosmic Orange JP Dual-eSIM שנה אחריות מעבדות DCS ללא סים פיזי",
       "brand": "Apple",
-      "model": "טאבלט מחודש Apple iPad Pro 10.5 2017 256GB",
-      "device_type": "tablet",
-      "ram_gb": 4,
-      "storage_gb": 256,
-      "price_ils": 449,
-      "deal_price_ils": 449,
-      "deal_label": "449 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.itoutlet.co.il/items/9158222-%D7%98%D7%90%D7%91%D7%9C%D7%98-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Apple-iPad-Pro-10-5-2017-256GB",
-      "screen_size_in": 10.5,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "IT Outlet",
-      "title": "טלפון סלולרי מחודש Samsung Galaxy S10 PLUS 128GB",
-      "brand": "Samsung",
-      "model": "טלפון סלולרי מחודש Samsung Galaxy S10 PLUS 128GB",
-      "device_type": "phone",
-      "ram_gb": 8,
-      "storage_gb": 128,
-      "price_ils": 549,
-      "deal_price_ils": 549,
-      "deal_label": "549 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.itoutlet.co.il/items/5987191-%D7%98%D7%9C%D7%A4%D7%95%D7%9F-%D7%A1%D7%9C%D7%95%D7%9C%D7%A8%D7%99-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Samsung-Galaxy-S10-PLUS-128GB-%D7%A1%D7%9E%D7%A1%D7%95%D7%A0%D7%92",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "IT Outlet",
-      "title": "טאבלט מחודש Samsung Galaxy Tab A 10.1 (2019)",
-      "brand": "Samsung",
-      "model": "טאבלט מחודש Samsung Galaxy Tab A 10.1 (2019)",
-      "device_type": "tablet",
-      "ram_gb": 6,
-      "storage_gb": 128,
-      "price_ils": 549,
-      "deal_price_ils": 549,
-      "deal_label": "549 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.itoutlet.co.il/items/9107086-%D7%98%D7%90%D7%91%D7%9C%D7%98-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Samsung-Galaxy-Tab-A-10-1-2019-%D7%A1%D7%9E%D7%A1%D7%95%D7%A0%D7%92",
-      "screen_size_in": 10.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "IT Outlet",
-      "title": "טלפון סלולרי מחודש Samsung Galaxy S20 FE 128GB",
-      "brand": "Samsung",
-      "model": "טלפון סלולרי מחודש Samsung Galaxy S20 FE 128GB",
-      "device_type": "phone",
-      "ram_gb": 8,
-      "storage_gb": 128,
-      "price_ils": 849,
-      "deal_price_ils": 849,
-      "deal_label": "849 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.itoutlet.co.il/items/9143332-%D7%98%D7%9C%D7%A4%D7%95%D7%9F-%D7%A1%D7%9C%D7%95%D7%9C%D7%A8%D7%99-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Samsung-Galaxy-S20-FE-128GB-%D7%A1%D7%9E%D7%A1%D7%95%D7%A0%D7%92",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "IT Outlet",
-      "title": "טלפון סלולרי מחודש Apple iPhone 12 128GB",
-      "brand": "Apple",
-      "model": "טלפון סלולרי מחודש Apple iPhone 12 128GB",
-      "device_type": "phone",
-      "ram_gb": 4,
-      "storage_gb": 128,
-      "price_ils": 899,
-      "deal_price_ils": 899,
-      "deal_label": "899 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.itoutlet.co.il/items/8429497-%D7%98%D7%9C%D7%A4%D7%95%D7%9F-%D7%A1%D7%9C%D7%95%D7%9C%D7%A8%D7%99-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Apple-iPhone-12-128GB-",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "IT Outlet",
-      "title": "טלפון סלולרי מחודש Apple iPhone 13 128GB",
-      "brand": "Apple",
-      "model": "טלפון סלולרי מחודש Apple iPhone 13 128GB",
-      "device_type": "phone",
-      "ram_gb": 4,
-      "storage_gb": 128,
-      "price_ils": 999,
-      "deal_price_ils": 999,
-      "deal_label": "999 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.itoutlet.co.il/items/7949332-%D7%98%D7%9C%D7%A4%D7%95%D7%9F-%D7%A1%D7%9C%D7%95%D7%9C%D7%A8%D7%99-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Apple-iPhone-13-128GB",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "IT Outlet",
-      "title": "טלפון סלולרי מחודש Apple iPhone 12 Pro 128GB",
-      "brand": "Apple",
-      "model": "טלפון סלולרי מחודש Apple iPhone 12 Pro 128GB",
-      "device_type": "phone",
-      "ram_gb": 6,
-      "storage_gb": 128,
-      "price_ils": 1099,
-      "deal_price_ils": 1099,
-      "deal_label": "1,099 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.itoutlet.co.il/items/8559000-%D7%98%D7%9C%D7%A4%D7%95%D7%9F-%D7%A1%D7%9C%D7%95%D7%9C%D7%A8%D7%99-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Apple-iPhone-12-Pro-128GB",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "IT Outlet",
-      "title": "טלפון סלולרי מחודש Apple iPhone 12 Pro 256GB",
-      "brand": "Apple",
-      "model": "טלפון סלולרי מחודש Apple iPhone 12 Pro 256GB",
-      "device_type": "phone",
-      "ram_gb": 6,
-      "storage_gb": 256,
-      "price_ils": 1000,
-      "deal_price_ils": 1000,
-      "deal_label": "1,000 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://www.itoutlet.co.il/items/9689661-%D7%98%D7%9C%D7%A4%D7%95%D7%9F-%D7%A1%D7%9C%D7%95%D7%9C%D7%A8%D7%99-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Apple-iPhone-12-Pro-256GB",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    }
-  ],
-  "partner": [
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 15 Pro Max 256GB 5G מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 15 Pro Max 256GB 5G מחודש",
+      "model": "אריזה פתוחה לא מאוקטב Apple iPhone 17 Pro Max 256GB Cosmic Orange JP Dual-eSIM שנה אחריות מעבדות DCS ללא סים פיזי",
       "device_type": "phone",
       "ram_gb": 8,
       "storage_gb": 256,
-      "price_ils": 2599,
-      "deal_price_ils": 2599,
-      "deal_label": "2,599 ₪",
+      "price_ils": 4769,
+      "deal_price_ils": 4769,
+      "deal_label": "4,769 ₪",
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-dakq5n0d",
+      "url": "https://www.gomobile.co.il/product/%d7%90%d7%a8%d7%99%d7%96%d7%94-%d7%a4%d7%aa%d7%95%d7%97%d7%94-%d7%9c%d7%90-%d7%9e%d7%90%d7%95%d7%a7%d7%98%d7%91-apple-iphone-17-pro-max-256gb-cosmic-orange-jp-dual-esim-%d7%a9%d7%a0%d7%94-%d7%90%d7%97/",
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 14 Plus 256GB מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 14 Plus 256GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 4,
-      "storage_gb": 256,
-      "price_ils": 1699,
-      "deal_price_ils": 1699,
-      "deal_label": "1,699 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-d6gl38xe",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי Galaxy S22 Plus 5G 256GB מחודש",
-      "brand": "Samsung",
-      "model": "טלפון סלולרי Galaxy S22 Plus 5G 256GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 8,
-      "storage_gb": 256,
-      "price_ils": 1299,
-      "deal_price_ils": 1299,
-      "deal_label": "1,299 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-d3bai0qj",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 15 128GB מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 15 128GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 6,
-      "storage_gb": 128,
-      "price_ils": 1799,
-      "deal_price_ils": 1799,
-      "deal_label": "1,799 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-ddnzoj8g",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 15 Pro 128GB 5G מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 15 Pro 128GB 5G מחודש",
-      "device_type": "phone",
-      "ram_gb": 8,
-      "storage_gb": 128,
-      "price_ils": 2099,
-      "deal_price_ils": 2099,
-      "deal_label": "2,099 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-dbaf1btx",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 14 256GB 5G מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 14 256GB 5G מחודש",
-      "device_type": "phone",
-      "ram_gb": 4,
-      "storage_gb": 256,
-      "price_ils": 1499,
-      "deal_price_ils": 1499,
-      "deal_label": "1,499 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-d3bai0pi",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי Samsung Galaxy S24 Ultra 256GB מחודש",
-      "brand": "Samsung",
-      "model": "טלפון סלולרי Samsung Galaxy S24 Ultra 256GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 12,
-      "storage_gb": 256,
-      "price_ils": 2499,
-      "deal_price_ils": 2499,
-      "deal_label": "2,499 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-dakq5n78",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 15 Pro 256GB 5G מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 15 Pro 256GB 5G מחודש",
-      "device_type": "phone",
-      "ram_gb": 8,
-      "storage_gb": 256,
-      "price_ils": 2299,
-      "deal_price_ils": 2299,
-      "deal_label": "2,299 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-dakir5aw",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 13 256GB מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 13 256GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 4,
-      "storage_gb": 256,
-      "price_ils": 1199,
-      "deal_price_ils": 1199,
-      "deal_label": "1,199 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-d1isoaya",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 14 128GB מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 14 128GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 4,
-      "storage_gb": 128,
-      "price_ils": 1399,
-      "deal_price_ils": 1399,
-      "deal_label": "1,399 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-d1m4rxz5",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי Samsung S22 Ultra 256GB מחודש",
-      "brand": "Samsung",
-      "model": "טלפון סלולרי Samsung S22 Ultra 256GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 12,
-      "storage_gb": 256,
-      "price_ils": 1499,
-      "deal_price_ils": 1499,
-      "deal_label": "1,499 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-d1umip5y",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 14 Pro Max 256GB מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 14 Pro Max 256GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 8,
-      "storage_gb": 256,
-      "price_ils": 1899,
-      "deal_price_ils": 1899,
-      "deal_label": "1,899 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-d1m4ry1h",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 14 Pro Max 128GB מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 14 Pro Max 128GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 8,
-      "storage_gb": 128,
-      "price_ils": 1749,
-      "deal_price_ils": 1749,
-      "deal_label": "1,749 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-d1m4ry0g",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 14 Plus 128GB מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 14 Plus 128GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 4,
-      "storage_gb": 128,
-      "price_ils": 1499,
-      "deal_price_ils": 1499,
-      "deal_label": "1,499 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-d1zdkaj8",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 13 Pro 256GB מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 13 Pro 256GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 6,
-      "storage_gb": 256,
-      "price_ils": 1499,
-      "deal_price_ils": 1499,
-      "deal_label": "1,499 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-d1isoax9",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי Samsung S22 Ultra 512GB מחודש",
-      "brand": "Samsung",
-      "model": "טלפון סלולרי Samsung S22 Ultra 512GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 12,
-      "storage_gb": 512,
-      "price_ils": 1899,
-      "deal_price_ils": 1899,
-      "deal_label": "1,899 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-d1riyjs1",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 13 Pro Max 128GB מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 13 Pro Max 128GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 8,
-      "storage_gb": 128,
-      "price_ils": 1399,
-      "deal_price_ils": 1399,
-      "deal_label": "1,399 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-d1akkfpy",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 14 Pro 256GB 5G מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 14 Pro 256GB 5G מחודש",
-      "device_type": "phone",
-      "ram_gb": 6,
-      "storage_gb": 256,
-      "price_ils": 1999,
-      "deal_price_ils": 1999,
-      "deal_label": "1,999 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-d1a6chd3",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי Samsung Galaxy S23 Ultra 256GB מחודש",
-      "brand": "Samsung",
-      "model": "טלפון סלולרי Samsung Galaxy S23 Ultra 256GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 12,
-      "storage_gb": 256,
-      "price_ils": 1899,
-      "deal_price_ils": 1899,
-      "deal_label": "1,899 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-deccvtee",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 15 256GB מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 15 256GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 6,
-      "storage_gb": 256,
-      "price_ils": 1999,
-      "deal_price_ils": 1999,
-      "deal_label": "1,999 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-ddnzojfy",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 15 Pro Max 512GB מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 15 Pro Max 512GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 8,
-      "storage_gb": 512,
-      "price_ils": 3199,
-      "deal_price_ils": 3199,
-      "deal_label": "3,199 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-ddnzojup",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 13 128GB 5G מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 13 128GB 5G מחודש",
-      "device_type": "phone",
-      "ram_gb": 4,
-      "storage_gb": 128,
-      "price_ils": 999,
-      "deal_price_ils": 999,
-      "deal_label": "999 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-cxt4680i",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי Samsung S24 Plus 256GB מחודש",
-      "brand": "Samsung",
-      "model": "טלפון סלולרי Samsung S24 Plus 256GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 12,
-      "storage_gb": 256,
-      "price_ils": 1799,
-      "deal_price_ils": 1799,
-      "deal_label": "1,799 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-dcr9h6ge",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי Samsung Galaxy S24 Ultra 512GB מחודש",
-      "brand": "Samsung",
-      "model": "טלפון סלולרי Samsung Galaxy S24 Ultra 512GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 12,
-      "storage_gb": 512,
-      "price_ils": 2699,
-      "deal_price_ils": 2699,
-      "deal_label": "2,699 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-ddo5g266",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי Samsung Galaxy S23 FE 128GB מחודש",
-      "brand": "Samsung",
-      "model": "טלפון סלולרי Samsung Galaxy S23 FE 128GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 12,
-      "storage_gb": 128,
-      "price_ils": 1099,
-      "deal_price_ils": 1099,
-      "deal_label": "1,099 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-d0wrhay6",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 15 Pro 512GB 5G מחודש - צבע טיטניום שחור",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 15 Pro 512GB 5G מחודש - צבע טיטניום שחור",
-      "device_type": "phone",
-      "ram_gb": 8,
-      "storage_gb": 512,
-      "price_ils": 2599,
-      "deal_price_ils": 2599,
-      "deal_label": "2,599 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-didv2zgg",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי iPhone 15 Plus 128GB מחודש",
-      "brand": "Apple",
-      "model": "טלפון סלולרי iPhone 15 Plus 128GB מחודש",
-      "device_type": "phone",
-      "ram_gb": 6,
-      "storage_gb": 128,
-      "price_ils": 1999,
-      "deal_price_ils": 1999,
-      "deal_label": "1,999 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-ddnzojmv",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי Samsung Galaxy S24 FE 128GB מחודש בצבע אפור",
-      "brand": "Samsung",
-      "model": "טלפון סלולרי Samsung Galaxy S24 FE 128GB מחודש בצבע אפור",
-      "device_type": "phone",
-      "ram_gb": 12,
-      "storage_gb": 128,
-      "price_ils": 999,
-      "deal_price_ils": 999,
-      "deal_label": "999 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-dghwmxom",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי Samsung Galaxy S23 Plus 256GB מחודש בצבע לבנדר",
-      "brand": "Samsung",
-      "model": "טלפון סלולרי Samsung Galaxy S23 Plus 256GB מחודש בצבע לבנדר",
-      "device_type": "phone",
-      "ram_gb": 12,
-      "storage_gb": 256,
-      "price_ils": 1599,
-      "deal_price_ils": 1599,
-      "deal_label": "1,599 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-dghwmxrw",
-      "screen_size_in": 6.7,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
-    },
-    {
-      "store": "Partner Plus",
-      "title": "טלפון סלולרי Samsung Galaxy S23 128GB מחודש - צבע שחור",
-      "brand": "Samsung",
-      "model": "טלפון סלולרי Samsung Galaxy S23 128GB מחודש - צבע שחור",
-      "device_type": "phone",
-      "ram_gb": 12,
-      "storage_gb": 128,
-      "price_ils": 1199,
-      "deal_price_ils": 1199,
-      "deal_label": "1,199 ₪",
-      "warranty_months": 12,
-      "stock_status": "🟢 In Stock",
-      "url": "https://partnerplus.partner.co.il/1-didv2zps",
-      "screen_size_in": 6.1,
-      "image_url": "",
-      "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     }
   ],
   "dynamica": [
@@ -935,7 +209,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -954,7 +228,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -973,7 +247,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -992,7 +266,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1011,7 +285,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1030,7 +304,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1049,7 +323,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1068,7 +342,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1087,7 +361,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1106,7 +380,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1125,7 +399,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1144,7 +418,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1163,7 +437,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1182,7 +456,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1201,7 +475,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1220,7 +494,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1239,7 +513,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1258,7 +532,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1277,7 +551,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1296,7 +570,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1315,7 +589,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1334,7 +608,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1353,7 +627,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1372,7 +646,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1391,7 +665,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1410,7 +684,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1429,7 +703,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1448,7 +722,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1467,7 +741,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1486,7 +760,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1505,7 +779,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1524,7 +798,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1543,7 +817,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1562,7 +836,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "Dynamica Outlet",
@@ -1581,7 +855,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     }
   ],
   "vmobile": [
@@ -1602,7 +876,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1621,7 +895,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1640,7 +914,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1659,7 +933,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1678,7 +952,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1697,7 +971,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1716,7 +990,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1735,7 +1009,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1754,7 +1028,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1773,7 +1047,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1792,7 +1066,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1811,7 +1085,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1830,7 +1104,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1849,7 +1123,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1868,7 +1142,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1887,7 +1161,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1906,7 +1180,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1925,7 +1199,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1944,7 +1218,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1963,7 +1237,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -1982,7 +1256,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -2001,7 +1275,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -2020,7 +1294,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -2039,7 +1313,7 @@
       "screen_size_in": 6.1,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -2058,7 +1332,7 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -2077,7 +1351,7 @@
       "screen_size_in": 5.8,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "VMobile",
@@ -2096,7 +1370,733 @@
       "screen_size_in": 6.7,
       "image_url": "",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
+    }
+  ],
+  "partner": [
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 15 Pro Max 256GB 5G מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 15 Pro Max 256GB 5G מחודש",
+      "device_type": "phone",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "price_ils": 2599,
+      "deal_price_ils": 2599,
+      "deal_label": "2,599 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-dakq5n0d",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי Samsung Galaxy S24 Ultra 256GB מחודש",
+      "brand": "Samsung",
+      "model": "טלפון סלולרי Samsung Galaxy S24 Ultra 256GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "price_ils": 2499,
+      "deal_price_ils": 2499,
+      "deal_label": "2,499 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-dakq5n78",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 14 256GB 5G מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 14 256GB 5G מחודש",
+      "device_type": "phone",
+      "ram_gb": 4,
+      "storage_gb": 256,
+      "price_ils": 1499,
+      "deal_price_ils": 1499,
+      "deal_label": "1,499 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-d3bai0pi",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי Galaxy S22 Plus 5G 256GB מחודש",
+      "brand": "Samsung",
+      "model": "טלפון סלולרי Galaxy S22 Plus 5G 256GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "price_ils": 1299,
+      "deal_price_ils": 1299,
+      "deal_label": "1,299 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-d3bai0qj",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 14 Plus 256GB מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 14 Plus 256GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 4,
+      "storage_gb": 256,
+      "price_ils": 1699,
+      "deal_price_ils": 1699,
+      "deal_label": "1,699 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-d6gl38xe",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 15 128GB מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 15 128GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "price_ils": 1799,
+      "deal_price_ils": 1799,
+      "deal_label": "1,799 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-ddnzoj8g",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 15 Pro 256GB 5G מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 15 Pro 256GB 5G מחודש",
+      "device_type": "phone",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "price_ils": 2299,
+      "deal_price_ils": 2299,
+      "deal_label": "2,299 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-dakir5aw",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 15 Pro 128GB 5G מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 15 Pro 128GB 5G מחודש",
+      "device_type": "phone",
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "price_ils": 2099,
+      "deal_price_ils": 2099,
+      "deal_label": "2,099 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-dbaf1btx",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי Samsung S22 Ultra 256GB מחודש",
+      "brand": "Samsung",
+      "model": "טלפון סלולרי Samsung S22 Ultra 256GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "price_ils": 1499,
+      "deal_price_ils": 1499,
+      "deal_label": "1,499 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-d1umip5y",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 13 256GB מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 13 256GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 4,
+      "storage_gb": 256,
+      "price_ils": 1199,
+      "deal_price_ils": 1199,
+      "deal_label": "1,199 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-d1isoaya",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 14 Pro Max 256GB מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 14 Pro Max 256GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "price_ils": 1899,
+      "deal_price_ils": 1899,
+      "deal_label": "1,899 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-d1m4ry1h",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 14 Pro Max 128GB מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 14 Pro Max 128GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "price_ils": 1749,
+      "deal_price_ils": 1749,
+      "deal_label": "1,749 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-d1m4ry0g",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 14 128GB מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 14 128GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 4,
+      "storage_gb": 128,
+      "price_ils": 1399,
+      "deal_price_ils": 1399,
+      "deal_label": "1,399 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-d1m4rxz5",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 14 Plus 128GB מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 14 Plus 128GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 4,
+      "storage_gb": 128,
+      "price_ils": 1499,
+      "deal_price_ils": 1499,
+      "deal_label": "1,499 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-d1zdkaj8",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 13 Pro 256GB מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 13 Pro 256GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 6,
+      "storage_gb": 256,
+      "price_ils": 1499,
+      "deal_price_ils": 1499,
+      "deal_label": "1,499 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-d1isoax9",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי Samsung S22 Ultra 512GB מחודש",
+      "brand": "Samsung",
+      "model": "טלפון סלולרי Samsung S22 Ultra 512GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 12,
+      "storage_gb": 512,
+      "price_ils": 1899,
+      "deal_price_ils": 1899,
+      "deal_label": "1,899 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-d1riyjs1",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 13 Pro Max 128GB מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 13 Pro Max 128GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "price_ils": 1399,
+      "deal_price_ils": 1399,
+      "deal_label": "1,399 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-d1akkfpy",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי Samsung Galaxy S23 Ultra 256GB מחודש",
+      "brand": "Samsung",
+      "model": "טלפון סלולרי Samsung Galaxy S23 Ultra 256GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "price_ils": 1899,
+      "deal_price_ils": 1899,
+      "deal_label": "1,899 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-deccvtee",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 15 Pro Max 512GB מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 15 Pro Max 512GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 8,
+      "storage_gb": 512,
+      "price_ils": 3199,
+      "deal_price_ils": 3199,
+      "deal_label": "3,199 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-ddnzojup",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 14 Pro 256GB 5G מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 14 Pro 256GB 5G מחודש",
+      "device_type": "phone",
+      "ram_gb": 6,
+      "storage_gb": 256,
+      "price_ils": 1999,
+      "deal_price_ils": 1999,
+      "deal_label": "1,999 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-d1a6chd3",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 13 128GB 5G מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 13 128GB 5G מחודש",
+      "device_type": "phone",
+      "ram_gb": 4,
+      "storage_gb": 128,
+      "price_ils": 999,
+      "deal_price_ils": 999,
+      "deal_label": "999 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-cxt4680i",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 15 256GB מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 15 256GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 6,
+      "storage_gb": 256,
+      "price_ils": 1999,
+      "deal_price_ils": 1999,
+      "deal_label": "1,999 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-ddnzojfy",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי Samsung S24 Plus 256GB מחודש",
+      "brand": "Samsung",
+      "model": "טלפון סלולרי Samsung S24 Plus 256GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "price_ils": 1799,
+      "deal_price_ils": 1799,
+      "deal_label": "1,799 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-dcr9h6ge",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי Samsung Galaxy S24 Ultra 512GB מחודש",
+      "brand": "Samsung",
+      "model": "טלפון סלולרי Samsung Galaxy S24 Ultra 512GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 12,
+      "storage_gb": 512,
+      "price_ils": 2699,
+      "deal_price_ils": 2699,
+      "deal_label": "2,699 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-ddo5g266",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי Samsung Galaxy S24 FE 128GB מחודש בצבע אפור",
+      "brand": "Samsung",
+      "model": "טלפון סלולרי Samsung Galaxy S24 FE 128GB מחודש בצבע אפור",
+      "device_type": "phone",
+      "ram_gb": 12,
+      "storage_gb": 128,
+      "price_ils": 999,
+      "deal_price_ils": 999,
+      "deal_label": "999 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-dghwmxom",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי Samsung Galaxy S23 128GB מחודש - צבע שחור",
+      "brand": "Samsung",
+      "model": "טלפון סלולרי Samsung Galaxy S23 128GB מחודש - צבע שחור",
+      "device_type": "phone",
+      "ram_gb": 12,
+      "storage_gb": 128,
+      "price_ils": 1199,
+      "deal_price_ils": 1199,
+      "deal_label": "1,199 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-didv2zps",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי Samsung Galaxy S23 Plus 256GB מחודש בצבע לבנדר",
+      "brand": "Samsung",
+      "model": "טלפון סלולרי Samsung Galaxy S23 Plus 256GB מחודש בצבע לבנדר",
+      "device_type": "phone",
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "price_ils": 1599,
+      "deal_price_ils": 1599,
+      "deal_label": "1,599 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-dghwmxrw",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 15 Plus 128GB מחודש",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 15 Plus 128GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "price_ils": 1999,
+      "deal_price_ils": 1999,
+      "deal_label": "1,999 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-ddnzojmv",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי iPhone 15 Pro 512GB 5G מחודש - צבע טיטניום שחור",
+      "brand": "Apple",
+      "model": "טלפון סלולרי iPhone 15 Pro 512GB 5G מחודש - צבע טיטניום שחור",
+      "device_type": "phone",
+      "ram_gb": 8,
+      "storage_gb": 512,
+      "price_ils": 2599,
+      "deal_price_ils": 2599,
+      "deal_label": "2,599 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-didv2zgg",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "Partner Plus",
+      "title": "טלפון סלולרי Samsung Galaxy S23 FE 128GB מחודש",
+      "brand": "Samsung",
+      "model": "טלפון סלולרי Samsung Galaxy S23 FE 128GB מחודש",
+      "device_type": "phone",
+      "ram_gb": 12,
+      "storage_gb": 128,
+      "price_ils": 1099,
+      "deal_price_ils": 1099,
+      "deal_label": "1,099 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://partnerplus.partner.co.il/1-d0wrhay6",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    }
+  ],
+  "itoutlet": [
+    {
+      "store": "IT Outlet",
+      "title": "טאבלט מחודש Apple iPad Pro 10.5 2017 256GB",
+      "brand": "Apple",
+      "model": "טאבלט מחודש Apple iPad Pro 10.5 2017 256GB",
+      "device_type": "tablet",
+      "ram_gb": 4,
+      "storage_gb": 256,
+      "price_ils": 449,
+      "deal_price_ils": 449,
+      "deal_label": "449 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.itoutlet.co.il/items/9158222-%D7%98%D7%90%D7%91%D7%9C%D7%98-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Apple-iPad-Pro-10-5-2017-256GB",
+      "screen_size_in": 10.5,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "IT Outlet",
+      "title": "טלפון סלולרי מחודש Samsung Galaxy S10 PLUS 128GB",
+      "brand": "Samsung",
+      "model": "טלפון סלולרי מחודש Samsung Galaxy S10 PLUS 128GB",
+      "device_type": "phone",
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "price_ils": 549,
+      "deal_price_ils": 549,
+      "deal_label": "549 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.itoutlet.co.il/items/5987191-%D7%98%D7%9C%D7%A4%D7%95%D7%9F-%D7%A1%D7%9C%D7%95%D7%9C%D7%A8%D7%99-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Samsung-Galaxy-S10-PLUS-128GB-%D7%A1%D7%9E%D7%A1%D7%95%D7%A0%D7%92",
+      "screen_size_in": 6.7,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "IT Outlet",
+      "title": "טאבלט מחודש Samsung Galaxy Tab A 10.1 (2019)",
+      "brand": "Samsung",
+      "model": "טאבלט מחודש Samsung Galaxy Tab A 10.1 (2019)",
+      "device_type": "tablet",
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "price_ils": 549,
+      "deal_price_ils": 549,
+      "deal_label": "549 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.itoutlet.co.il/items/9107086-%D7%98%D7%90%D7%91%D7%9C%D7%98-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Samsung-Galaxy-Tab-A-10-1-2019-%D7%A1%D7%9E%D7%A1%D7%95%D7%A0%D7%92",
+      "screen_size_in": 10.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "IT Outlet",
+      "title": "טלפון סלולרי מחודש Samsung Galaxy S20 FE 128GB",
+      "brand": "Samsung",
+      "model": "טלפון סלולרי מחודש Samsung Galaxy S20 FE 128GB",
+      "device_type": "phone",
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "price_ils": 849,
+      "deal_price_ils": 849,
+      "deal_label": "849 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.itoutlet.co.il/items/9143332-%D7%98%D7%9C%D7%A4%D7%95%D7%9F-%D7%A1%D7%9C%D7%95%D7%9C%D7%A8%D7%99-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Samsung-Galaxy-S20-FE-128GB-%D7%A1%D7%9E%D7%A1%D7%95%D7%A0%D7%92",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "IT Outlet",
+      "title": "טלפון סלולרי מחודש Apple iPhone 12 128GB",
+      "brand": "Apple",
+      "model": "טלפון סלולרי מחודש Apple iPhone 12 128GB",
+      "device_type": "phone",
+      "ram_gb": 4,
+      "storage_gb": 128,
+      "price_ils": 899,
+      "deal_price_ils": 899,
+      "deal_label": "899 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.itoutlet.co.il/items/8429497-%D7%98%D7%9C%D7%A4%D7%95%D7%9F-%D7%A1%D7%9C%D7%95%D7%9C%D7%A8%D7%99-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Apple-iPhone-12-128GB-",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "IT Outlet",
+      "title": "טלפון סלולרי מחודש Apple iPhone 13 128GB",
+      "brand": "Apple",
+      "model": "טלפון סלולרי מחודש Apple iPhone 13 128GB",
+      "device_type": "phone",
+      "ram_gb": 4,
+      "storage_gb": 128,
+      "price_ils": 999,
+      "deal_price_ils": 999,
+      "deal_label": "999 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.itoutlet.co.il/items/7949332-%D7%98%D7%9C%D7%A4%D7%95%D7%9F-%D7%A1%D7%9C%D7%95%D7%9C%D7%A8%D7%99-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Apple-iPhone-13-128GB",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "IT Outlet",
+      "title": "טלפון סלולרי מחודש Apple iPhone 12 Pro 128GB",
+      "brand": "Apple",
+      "model": "טלפון סלולרי מחודש Apple iPhone 12 Pro 128GB",
+      "device_type": "phone",
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "price_ils": 1099,
+      "deal_price_ils": 1099,
+      "deal_label": "1,099 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.itoutlet.co.il/items/8559000-%D7%98%D7%9C%D7%A4%D7%95%D7%9F-%D7%A1%D7%9C%D7%95%D7%9C%D7%A8%D7%99-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Apple-iPhone-12-Pro-128GB",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
+    },
+    {
+      "store": "IT Outlet",
+      "title": "טלפון סלולרי מחודש Apple iPhone 12 Pro 256GB",
+      "brand": "Apple",
+      "model": "טלפון סלולרי מחודש Apple iPhone 12 Pro 256GB",
+      "device_type": "phone",
+      "ram_gb": 6,
+      "storage_gb": 256,
+      "price_ils": 1000,
+      "deal_price_ils": 1000,
+      "deal_label": "1,000 ₪",
+      "warranty_months": 12,
+      "stock_status": "🟢 In Stock",
+      "url": "https://www.itoutlet.co.il/items/9689661-%D7%98%D7%9C%D7%A4%D7%95%D7%9F-%D7%A1%D7%9C%D7%95%D7%9C%D7%A8%D7%99-%D7%9E%D7%97%D7%95%D7%93%D7%A9-Apple-iPhone-12-Pro-256GB",
+      "screen_size_in": 6.1,
+      "image_url": "",
+      "confidence_level": "verified",
+      "scraped_at": "2026-12-23"
     }
   ],
   "istore": [
@@ -2330,7 +2330,7 @@
       "screen_size_in": 6.1,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2026/10/0002892_-15-apple-iphone-15-black-128gb_510-800t.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2349,7 +2349,7 @@
       "screen_size_in": 6.1,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2026/10/846949e5e00d8afb18ad9a9b238e6ba6-800t.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2368,7 +2368,7 @@
       "screen_size_in": 6.7,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2026/10/0002856_-15-apple-iphone-15-pro-natural-titanium-128gb_510-800t.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2387,7 +2387,7 @@
       "screen_size_in": 6.1,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2026/10/0002856_-15-apple-iphone-15-pro-natural-titanium-128gb_510-800t.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2406,7 +2406,7 @@
       "screen_size_in": 6.1,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2024/02/14-plus-yellow-scaled.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2425,7 +2425,7 @@
       "screen_size_in": 6.1,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2026/10/14-white-800t.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2444,7 +2444,7 @@
       "screen_size_in": 6.1,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2023/09/3e6f3cfbc96e0e789086b23f54788ea2.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2463,7 +2463,7 @@
       "screen_size_in": 6.1,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2023/09/3e6f3cfbc96e0e789086b23f54788ea2.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2482,7 +2482,7 @@
       "screen_size_in": 6.1,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2023/09/3e6f3cfbc96e0e789086b23f54788ea2.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2501,7 +2501,7 @@
       "screen_size_in": 6.1,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2026/10/846949e5e00d8afb18ad9a9b238e6ba6-800t.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2520,7 +2520,7 @@
       "screen_size_in": 6.1,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2026/10/0002856_-15-apple-iphone-15-pro-natural-titanium-128gb_510-800t.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2539,7 +2539,7 @@
       "screen_size_in": 6.1,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2026/10/14-black-800t.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2549,16 +2549,16 @@
       "device_type": "phone",
       "ram_gb": 6,
       "storage_gb": 128,
-      "price_ils": 1620,
-      "deal_price_ils": 1620,
-      "deal_label": "1,620 ₪",
+      "price_ils": 1595,
+      "deal_price_ils": 1595,
+      "deal_label": "1,595 ₪",
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
       "url": "https://buy-mobile.co.il/product/%d7%90%d7%99%d7%99%d7%a4%d7%95%d7%9f-%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-apple-iphone-15-128gb-%d7%90%d7%a4%d7%9c-2/",
       "screen_size_in": 6.1,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2026/10/0002892_-15-apple-iphone-15-black-128gb_510-800t.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2577,7 +2577,7 @@
       "screen_size_in": 6.1,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2023/10/15-265.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2596,7 +2596,7 @@
       "screen_size_in": 6.1,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2023/11/iphone-14-blue.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2615,7 +2615,7 @@
       "screen_size_in": 6.1,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2023/09/3e6f3cfbc96e0e789086b23f54788ea2.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2634,7 +2634,7 @@
       "screen_size_in": 5.8,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2024/01/13-mini-pink.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2644,16 +2644,16 @@
       "device_type": "phone",
       "ram_gb": 4,
       "storage_gb": 128,
-      "price_ils": 1049,
-      "deal_price_ils": 1049,
-      "deal_label": "1,049 ₪",
+      "price_ils": 1099,
+      "deal_price_ils": 1099,
+      "deal_label": "1,099 ₪",
       "warranty_months": 12,
       "stock_status": "🟢 In Stock",
       "url": "https://buy-mobile.co.il/product/%d7%98%d7%9c%d7%a4%d7%95%d7%9f-%d7%a1%d7%9c%d7%95%d7%9c%d7%a8%d7%99-apple-iphone-13-mini-128gb-%d7%90%d7%a4%d7%9c-%d7%9e%d7%90%d7%95%d7%a7%d7%98%d7%91/",
       "screen_size_in": 5.8,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2024/01/13-mini-black.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     },
     {
       "store": "BuyMobile",
@@ -2672,7 +2672,7 @@
       "screen_size_in": 6.7,
       "image_url": "https://buy-mobile.co.il/wp-content/uploads/2026/10/d5eb3a9e04618681ffed3ba38f3d4ff8-800t.webp",
       "confidence_level": "verified",
-      "scraped_at": "2026-12-22"
+      "scraped_at": "2026-12-23"
     }
   ]
 }
