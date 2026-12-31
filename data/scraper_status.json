@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-30T14:10:52.258956",
+  "last_updated": "2026-12-31T14:00:26.062547",
   "laptops": {
-    "total_items": 225,
+    "total_items": 249,
     "stores": {
       "itoutlet": {
         "display_name": "IT Outlet",
         "count": 12,
-        "scraped_at": "2026-12-30",
+        "scraped_at": "2026-12-31",
         "status": "fresh",
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
@@ -14,15 +14,15 @@
       "ecology": {
         "display_name": "Ecology Computers",
         "count": 6,
-        "scraped_at": "2026-12-30",
+        "scraped_at": "2026-12-31",
         "status": "fresh",
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
       },
       "lts": {
         "display_name": "LaptopTech LTS",
-        "count": 9,
-        "scraped_at": "2026-12-30",
+        "count": 11,
+        "scraped_at": "2026-12-31",
         "status": "fresh",
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
@@ -32,13 +32,13 @@
         "count": 7,
         "scraped_at": "2026-10-29",
         "status": "preserved",
-        "days_ago": 62,
-        "note": "Preserved stock (catalog unreachable from this IP (every URL attempt failed))"
+        "days_ago": 63,
+        "note": "Preserved stock (Anti-bot challenge or unreachable in CI)"
       },
       "cwc": {
         "display_name": "Olam HaKolnoa",
-        "count": 19,
-        "scraped_at": "2026-12-30",
+        "count": 41,
+        "scraped_at": "2026-12-31",
         "status": "fresh",
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
@@ -48,7 +48,7 @@
         "count": 4,
         "scraped_at": "2026-10-08",
         "status": "preserved",
-        "days_ago": 83,
+        "days_ago": 84,
         "note": "Preserved stock (catalog blocked (HTTP 403) and the browser fallback could not clear it)"
       },
       "alm": {
@@ -56,7 +56,7 @@
         "count": 4,
         "scraped_at": "2026-11-01",
         "status": "preserved",
-        "days_ago": 59,
+        "days_ago": 60,
         "note": "Preserved stock (Anti-bot challenge or unreachable in CI)"
       },
       "shufersal": {
@@ -64,29 +64,29 @@
         "count": 17,
         "scraped_at": "2026-10-08",
         "status": "preserved",
-        "days_ago": 83,
+        "days_ago": 84,
         "note": "Preserved stock (Anti-bot challenge or unreachable in CI)"
       },
       "p1000": {
         "display_name": "P1000",
         "count": 20,
         "scraped_at": "2026-12-30",
-        "status": "fresh",
-        "days_ago": 0,
-        "note": "Successfully scraped fresh catalog"
+        "status": "preserved",
+        "days_ago": 1,
+        "note": "Preserved stock (Anti-bot challenge or unreachable in CI)"
       },
       "lastprice": {
         "display_name": "LastPrice",
         "count": 7,
         "scraped_at": "2026-10-08",
         "status": "preserved",
-        "days_ago": 83,
+        "days_ago": 84,
         "note": "Preserved stock (Anti-bot challenge or unreachable in CI)"
       },
       "volt": {
         "display_name": "Volt",
         "count": 12,
-        "scraped_at": "2026-12-30",
+        "scraped_at": "2026-12-31",
         "status": "fresh",
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
@@ -94,7 +94,7 @@
       "ofekpc": {
         "display_name": "Ofek PC",
         "count": 6,
-        "scraped_at": "2026-12-30",
+        "scraped_at": "2026-12-31",
         "status": "fresh",
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
@@ -104,13 +104,13 @@
         "count": 15,
         "scraped_at": "2026-12-22",
         "status": "preserved",
-        "days_ago": 8,
+        "days_ago": 9,
         "note": "Preserved stock (Anti-bot challenge or unreachable in CI)"
       },
       "superprice": {
         "display_name": "SuperPrice",
         "count": 16,
-        "scraped_at": "2026-12-30",
+        "scraped_at": "2026-12-31",
         "status": "fresh",
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
@@ -120,7 +120,7 @@
         "count": 4,
         "scraped_at": "2026-12-20",
         "status": "preserved",
-        "days_ago": 10,
+        "days_ago": 11,
         "note": "Preserved stock (Anti-bot challenge or unreachable in CI)"
       },
       "ivory": {
@@ -128,13 +128,13 @@
         "count": 19,
         "scraped_at": "2026-10-08",
         "status": "preserved",
-        "days_ago": 83,
+        "days_ago": 84,
         "note": "Preserved stock (Anti-bot challenge or unreachable in CI)"
       },
       "espir": {
         "display_name": "Espircom",
         "count": 48,
-        "scraped_at": "2026-12-30",
+        "scraped_at": "2026-12-31",
         "status": "fresh",
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
@@ -144,18 +144,26 @@
   "mobile": {
     "total_items": 100,
     "stores": {
-      "dynamica": {
-        "display_name": "Dynamica Outlet",
-        "count": 11,
-        "scraped_at": "2026-12-30",
+      "gomobile": {
+        "display_name": "GoMobile Outlet",
+        "count": 10,
+        "scraped_at": "2026-12-31",
         "status": "fresh",
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
       },
-      "gomobile": {
-        "display_name": "GoMobile Outlet",
-        "count": 10,
-        "scraped_at": "2026-12-30",
+      "vmobile": {
+        "display_name": "VMobile",
+        "count": 11,
+        "scraped_at": "2026-12-31",
+        "status": "fresh",
+        "days_ago": 0,
+        "note": "Successfully scraped fresh catalog"
+      },
+      "dynamica": {
+        "display_name": "Dynamica Outlet",
+        "count": 11,
+        "scraped_at": "2026-12-31",
         "status": "fresh",
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
@@ -163,7 +171,7 @@
       "partner": {
         "display_name": "Partner Plus",
         "count": 30,
-        "scraped_at": "2026-12-30",
+        "scraped_at": "2026-12-31",
         "status": "fresh",
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
@@ -173,13 +181,13 @@
         "count": 6,
         "scraped_at": "2026-10-08",
         "status": "preserved",
-        "days_ago": 83,
+        "days_ago": 84,
         "note": "Preserved stock (anti-bot challenge or unreachable in CI)"
       },
-      "vmobile": {
-        "display_name": "VMobile",
-        "count": 11,
-        "scraped_at": "2026-12-30",
+      "itoutlet": {
+        "display_name": "IT Outlet",
+        "count": 8,
+        "scraped_at": "2026-12-31",
         "status": "fresh",
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
@@ -189,21 +197,13 @@
         "count": 5,
         "scraped_at": "2026-10-08",
         "status": "preserved",
-        "days_ago": 83,
+        "days_ago": 84,
         "note": "Preserved stock (anti-bot challenge or unreachable in CI)"
       },
       "buymobile": {
         "display_name": "BuyMobile",
         "count": 19,
-        "scraped_at": "2026-12-30",
-        "status": "fresh",
-        "days_ago": 0,
-        "note": "Successfully scraped fresh catalog"
-      },
-      "itoutlet": {
-        "display_name": "IT Outlet",
-        "count": 8,
-        "scraped_at": "2026-12-30",
+        "scraped_at": "2026-12-31",
         "status": "fresh",
         "days_ago": 0,
         "note": "Successfully scraped fresh catalog"
